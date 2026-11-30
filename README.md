@@ -17,18 +17,18 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | File | Rows | What it holds |
 | --- | ---: | --- |
 | [natures.csv](data/natures.csv) | 25 | Natures and the stats they raise and lower |
-| [abilities.csv](data/abilities.csv) | 220 | Abilities and what they do |
+| [abilities.csv](data/abilities.csv) | 219 | Abilities and what they do |
 | [items.csv](data/items.csv) | 166 | Held items and what they do |
 | [moves.csv](data/moves.csv) | 510 | Moves: type, category, power, accuracy, PP, priority, target, effects |
 | [pokemon.csv](data/pokemon.csv) | 352 | Pokémon and Megas: types, base stats, Mega stones |
-| [pokemon_abilities.csv](data/pokemon_abilities.csv) | 731 | Which abilities each Pokémon can have |
+| [pokemon_abilities.csv](data/pokemon_abilities.csv) | 730 | Which abilities each Pokémon can have |
 | [learnsets.csv](data/learnsets.csv) | 21,574 | Which moves each Pokémon can learn |
 | [formats.csv](data/formats.csv) | 4 | Formats and regulations, with their official dates |
 | [format_pokemon.csv](data/format_pokemon.csv) | 939 | The Pokémon legal in each regulation |
-| [tournaments.csv](data/tournaments.csv) | 636 | Tournaments: date, region, size, top cut |
-| [teams.csv](data/teams.csv) | 29,368 | Each player's result at a tournament: placement, record, opponents' win rates |
-| [team_members.csv](data/team_members.csv) | 173,421 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
-| [matches.csv](data/matches.csv) | 64,230 | Round-by-round results: who played whom and who won |
+| [tournaments.csv](data/tournaments.csv) | 654 | Tournaments: date, region, size, top cut |
+| [teams.csv](data/teams.csv) | 29,770 | Each player's result at a tournament: placement, record, opponents' win rates |
+| [team_members.csv](data/team_members.csv) | 175,773 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
+| [matches.csv](data/matches.csv) | 65,109 | Round-by-round results: who played whom and who won |
 | [mechanics_changes.csv](data/mechanics_changes.csv) | 2 | Balance changes per regulation (a move's accuracy, power or effect chance changing) |
 | [legacy_dex.csv](data/legacy_dex.csv) | 1,838 | Pokémon, moves, abilities and items from other games, not available yet (reference only) |
 | [legacy_events.csv](data/legacy_events.csv) | 137 | Official events from earlier games (training data for the mechanics models) |
