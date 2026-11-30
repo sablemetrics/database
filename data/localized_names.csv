@@ -143,6 +143,14 @@ ability,cloud-nine,ja,ノーてんき,あらゆる　天気の　影響がなく
 ability,cloud-nine,ko,날씨부정,모든 날씨의 영향이 없어진다.
 ability,cloud-nine,zh-Hans,无关天气,任何天气的影响都会消失。
 ability,cloud-nine,zh-Hant,無關天氣,任何天氣的影響都會消失。
+ability,commander,de,Kommandant,"Befindet sich ein Heerashai auf der Mitstreiterseite, springt das Pokémon bei Kampfantritt in dessen Maul und gibt von dort aus Befehle."
+ability,commander,es,Comandar,"Si al entrar en combate coincide con un Dondozo aliado, se cuela en el interior de su boca para tomar el control."
+ability,commander,fr,Commandant,"Si un Oyacata allié est sur le terrain quand ce Pokémon rejoint le combat, ce dernier entre dans sa bouche et devient son commandant."
+ability,commander,it,Torre di Comando,"Quando il Pokémon entra in campo ed è presente un Dondozo alleato, si ficca nella bocca di quest’ultimo e da lì impartisce ordini."
+ability,commander,ja,しれいとう,登場したとき　味方にヘイラッシャが　いると　口の中に入って　そこから　指令を　だす。
+ability,commander,ko,사령탑,등장했을 때 같은 편에 어써러셔가 있으면 입속에 들어가 안에서 지시를 내린다.
+ability,commander,zh-Hans,发号施令,出场时，若我方当中有吃吼霸， 就会进入其口中， 并从其口中发出指令。
+ability,commander,zh-Hant,發號施令,出場時，若我方有吃吼霸， 便會進入吃吼霸的口中， 從那裡發號施令。
 ability,competitive,de,Unbeugsamkeit,"Der Spezial-Angriff des Pokémon steigt stark, wenn einer seiner Statuswerte durch ein anderes Pokémon gesenkt wird."
 ability,competitive,es,Tenacidad,Aumenta mucho su Ataque Especial cuando el rival le reduce cualquiera de sus características.
 ability,competitive,fr,Battant,Augmente beaucoup l’Attaque Spéciale du Pokémon quand ses stats ont été baissées par l’adversaire.
@@ -1455,6 +1463,14 @@ ability,sticky-hold,ja,ねんちゃく,粘着質の　体に道具が　くっ�
 ability,sticky-hold,ko,점착,점성이 높은 몸에 도구가 달라붙어 있어 상대에게 도구를 뺏기지 않는다.
 ability,sticky-hold,zh-Hans,黏着,因为道具是粘在黏性身体上的， 所以不会被对手夺走。
 ability,sticky-hold,zh-Hant,黏著,道具會黏在 具有黏性的身體上， 不會被對手奪走。
+ability,storm-drain,de,Sturmsog,"Das Pokémon zieht Wasser-Attacken an, erleidet dadurch aber keinen Schaden. Stattdessen steigt sein Spezial-Angriff."
+ability,storm-drain,es,Colector,"Atrae y neutraliza los movimientos de tipo Agua, que además le aumentan el Ataque Especial."
+ability,storm-drain,fr,Lavabo,"Le Pokémon détourne sur lui les capacités de type Eau et les neutralise, tout en augmentant son Attaque Spéciale."
+ability,storm-drain,it,Acquascolo,Il Pokémon attira e neutralizza le mosse di tipo Acqua e fa aumentare il proprio Attacco Speciale.
+ability,storm-drain,ja,よびみず,みずタイプの　技を　自分に　よせつけダメージは　受けずに　特攻が　上がる。
+ability,storm-drain,ko,마중물,물타입의 기술을 자신에게 끌어모아 데미지를 받지 않고 특수공격이 올라간다.
+ability,storm-drain,zh-Hans,引水,将水属性的招式引到自己身上， 不会受到伤害，而是会提高特攻。
+ability,storm-drain,zh-Hant,引水,將水屬性的招式引到自己身上， 不但不會受到傷害， 反而會提高特攻。
 ability,strong-jaw,de,Titankiefer,Der kräftige Kiefer des Pokémon erhöht die Stärke seiner Biss-Attacken.
 ability,strong-jaw,es,Mandíbula Fuerte,Su robusta mandíbula le confiere una mordedura mucho más potente.
 ability,strong-jaw,fr,Prognathe,Le Pokémon a une mâchoire robuste qui augmente la puissance de ses capacités de morsure.
@@ -1695,6 +1711,22 @@ ability,water-bubble,ja,すいほう,自分に　対する　ほのおタイプ�
 ability,water-bubble,ko,수포,자신을 향하는 불꽃타입 기술의 위력을 떨어뜨린다. 화상을 입지 않는다.
 ability,water-bubble,zh-Hans,水泡,降低自己受到的火属性 招式的威力，不会灼伤。
 ability,water-bubble,zh-Hant,水泡,降低自己受到的火屬性 招式的威力。不會灼傷。
+ability,water-compaction,de,Verklumpen,"Wird das Pokémon von einer Wasser-Attacke getroffen, steigt seine Verteidigung stark."
+ability,water-compaction,es,Hidrorrefuerzo,Aumenta mucho su Defensa si lo alcanza un movimiento de tipo Agua.
+ability,water-compaction,fr,Sable Humide,Augmente beaucoup la Défense du Pokémon quand il subit une capacité de type Eau.
+ability,water-compaction,it,Idrorinforzo,"Se il Pokémon subisce una mossa di tipo Acqua, la sua Difesa aumenta di molto."
+ability,water-compaction,ja,みずがため,みずタイプの　技を　受けると防御が　ぐーんと　上がる。
+ability,water-compaction,ko,꾸덕꾸덕굳기,물타입의 기술로 공격받으면 방어가 크게 올라간다.
+ability,water-compaction,zh-Hans,遇水凝固,受到水属性的招式攻击时， 防御会大幅提高。
+ability,water-compaction,zh-Hant,遇水凝固,受到水屬性的招式攻擊時， 防禦會大幅提高。
+ability,water-veil,de,Aquahülle,Dank einer Hülle aus Wasser kann das Pokémon keine Verbrennungen erleiden.
+ability,water-veil,es,Velo Agua,Evita las quemaduras gracias a la capa de agua que lo envuelve.
+ability,water-veil,fr,Ignifu-Voile,Le voile qui recouvre le Pokémon le protège des brûlures.
+ability,water-veil,it,Idrovelo,Un velo d’acqua riveste il corpo del Pokémon impedendogli di venire scottato.
+ability,water-veil,ja,みずのベール,水のベールを　身にまといやけど状態に　ならない。
+ability,water-veil,ko,수의베일,물의 베일을 몸에 둘러서 화상 상태가 되지 않는다.
+ability,water-veil,zh-Hans,水幕,将水幕裹在身上， 不会变为灼伤状态。
+ability,water-veil,zh-Hant,水幕,將水幕裹在身上， 不會陷入灼傷狀態。
 ability,weak-armor,de,Bruchrüstung,"Erleidet das Pokémon Schaden durch eine physische Attacke, sinkt seine Verteidigung, aber dafür steigt seine Initiative stark."
 ability,weak-armor,es,Armadura Frágil,"Al recibir daño de un ataque físico, se reduce su Defensa, pero aumenta mucho su Velocidad."
 ability,weak-armor,fr,Armurouillée,"Quand le Pokémon est touché par une capacité physique, sa Défense baisse mais sa Vitesse augmente beaucoup."
@@ -7988,6 +8020,14 @@ pokemon,ditto,ja,メタモン,
 pokemon,ditto,ko,메타몽,
 pokemon,ditto,zh-Hans,百变怪,
 pokemon,ditto,zh-Hant,百變怪,
+pokemon,dondozo,de,Heerashai,
+pokemon,dondozo,es,Dondozo,
+pokemon,dondozo,fr,Oyacata,
+pokemon,dondozo,it,Dondozo,
+pokemon,dondozo,ja,ヘイラッシャ,
+pokemon,dondozo,ko,어써러셔,
+pokemon,dondozo,zh-Hans,吃吼霸,
+pokemon,dondozo,zh-Hant,吃吼霸,
 pokemon,dragalge,de,Tandrak,
 pokemon,dragalge,es,Dragalge,
 pokemon,dragalge,fr,Kravarech,
@@ -8548,6 +8588,22 @@ pokemon,hawlucha-mega,ja,メガルチャブル,
 pokemon,hawlucha-mega,ko,메가루차불,
 pokemon,hawlucha-mega,zh-Hans,超级摔角鹰人,
 pokemon,hawlucha-mega,zh-Hant,超級摔角鷹人,
+pokemon,heatran,de,Heatran,
+pokemon,heatran,es,Heatran,
+pokemon,heatran,fr,Heatran,
+pokemon,heatran,it,Heatran,
+pokemon,heatran,ja,ヒードラン,
+pokemon,heatran,ko,히드런,
+pokemon,heatran,zh-Hans,席多蓝恩,
+pokemon,heatran,zh-Hant,席多藍恩,
+pokemon,heatran-mega,de,Mega-Heatran,
+pokemon,heatran-mega,es,Mega-Heatran,
+pokemon,heatran-mega,fr,Méga-Heatran,
+pokemon,heatran-mega,it,MegaHeatran,
+pokemon,heatran-mega,ja,メガヒードラン,
+pokemon,heatran-mega,ko,메가히드런,
+pokemon,heatran-mega,zh-Hans,超级席多蓝恩,
+pokemon,heatran-mega,zh-Hant,超級席多藍恩,
 pokemon,heliolisk,de,Elezard,
 pokemon,heliolisk,es,Heliolisk,
 pokemon,heliolisk,fr,Iguolta,
@@ -9792,6 +9848,22 @@ pokemon,talonflame,ja,ファイアロー,
 pokemon,talonflame,ko,파이어로,
 pokemon,talonflame,zh-Hans,烈箭鹰,
 pokemon,talonflame,zh-Hant,烈箭鷹,
+pokemon,tatsugiri,de,Nigiragi,
+pokemon,tatsugiri,es,Tatsugiri,
+pokemon,tatsugiri,fr,Nigirigon,
+pokemon,tatsugiri,it,Tatsugiri,
+pokemon,tatsugiri,ja,シャリタツ,
+pokemon,tatsugiri,ko,싸리용,
+pokemon,tatsugiri,zh-Hans,米立龙,
+pokemon,tatsugiri,zh-Hant,米立龍,
+pokemon,tatsugiri-mega,de,Mega-Nigiragi,
+pokemon,tatsugiri-mega,es,Mega-Tatsugiri,
+pokemon,tatsugiri-mega,fr,Méga-Nigirigon,
+pokemon,tatsugiri-mega,it,MegaTatsugiri,
+pokemon,tatsugiri-mega,ja,メガシャリタツ,
+pokemon,tatsugiri-mega,ko,메가싸리용,
+pokemon,tatsugiri-mega,zh-Hans,超级米立龙,
+pokemon,tatsugiri-mega,zh-Hant,超級米立龍,
 pokemon,tauros,de,Tauros,
 pokemon,tauros,es,Tauros,
 pokemon,tauros,fr,Tauros,
