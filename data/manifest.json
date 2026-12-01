@@ -103,50 +103,50 @@
   },
   {
    "table": "tournaments.csv",
-   "rows": 666,
+   "rows": 668,
    "files": [
     {
      "path": "tournaments.csv",
-     "rows": 666,
-     "bytes": 69734
+     "rows": 668,
+     "bytes": 69944
     }
    ]
   },
   {
    "table": "teams.csv",
-   "rows": 30067,
+   "rows": 30122,
    "files": [
     {
      "path": "teams.csv",
-     "rows": 30067,
-     "bytes": 2381147
+     "rows": 30122,
+     "bytes": 2384730
     }
    ]
   },
   {
    "table": "team_members.csv",
-   "rows": 177555,
+   "rows": 177873,
    "files": [
     {
      "path": "team_members/part-001.csv",
-     "rows": 176552,
-     "bytes": 20971515
+     "rows": 176549,
+     "bytes": 20971435
     },
     {
      "path": "team_members/part-002.csv",
-     "rows": 1003,
-     "bytes": 118889
+     "rows": 1324,
+     "bytes": 156681
     }
    ]
   },
   {
    "table": "matches.csv",
-   "rows": 65779,
+   "rows": 65938,
    "files": [
     {
      "path": "matches.csv",
-     "rows": 65779,
-     "bytes": 4262449
+     "rows": 65938,
+     "bytes": 4272495
     }
    ]
   },

@@ -25,10 +25,10 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [learnsets.csv](data/learnsets.csv) | 21,574 | Which moves each Pokémon can learn |
 | [formats.csv](data/formats.csv) | 4 | Formats and regulations, with their official dates |
 | [format_pokemon.csv](data/format_pokemon.csv) | 939 | The Pokémon legal in each regulation |
-| [tournaments.csv](data/tournaments.csv) | 666 | Tournaments: date, region, size, top cut |
-| [teams.csv](data/teams.csv) | 30,067 | Each player's result at a tournament: placement, record, opponents' win rates |
-| [team_members/](team_members/) (2 parts) | 177,555 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
-| [matches.csv](data/matches.csv) | 65,779 | Round-by-round results: who played whom and who won |
+| [tournaments.csv](data/tournaments.csv) | 668 | Tournaments: date, region, size, top cut |
+| [teams.csv](data/teams.csv) | 30,122 | Each player's result at a tournament: placement, record, opponents' win rates |
+| [team_members/](team_members/) (2 parts) | 177,873 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
+| [matches.csv](data/matches.csv) | 65,938 | Round-by-round results: who played whom and who won |
 | [mechanics_changes.csv](data/mechanics_changes.csv) | 2 | Balance changes per regulation (a move's accuracy, power or effect chance changing) |
 | [legacy_dex.csv](data/legacy_dex.csv) | 1,838 | Pokémon, moves, abilities and items from other games, not available yet (reference only) |
 | [legacy_events.csv](data/legacy_events.csv) | 137 | Official events from earlier games (training data for the mechanics models) |
