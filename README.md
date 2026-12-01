@@ -38,7 +38,7 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [ranked_pokemon.csv](data/ranked_pokemon.csv) | 1,566 | Each snapshot's Pokémon ranking |
 | [ranked_detail.csv](data/ranked_detail.csv) | 64,986 | Each ranked Pokémon's most used moves, items, abilities, natures (with shares) and teammates |
 | [ranked_spreads.csv](data/ranked_spreads.csv) | 45,203 | Each ranked Pokémon's most used stat point spreads, with shares |
-| [upcoming_events.csv](data/upcoming_events.csv) | 78 | Upcoming official events: name, dates, place |
+| [upcoming_events.csv](data/upcoming_events.csv) | 79 | Upcoming official events: name, dates, place |
 | [localized_names.csv](data/localized_names.csv) | 10,293 | Pokémon, moves, abilities, items, natures and types in Spanish, French, German, Italian, Japanese, Korean and Chinese (official names, with the game's short text where there is one) |
 
 Every file is UTF-8 CSV with a header row and LF line endings. A large table is split into parts of at most 20 MB

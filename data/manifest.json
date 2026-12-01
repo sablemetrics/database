@@ -261,12 +261,12 @@
   },
   {
    "table": "upcoming_events.csv",
-   "rows": 78,
+   "rows": 79,
    "files": [
     {
      "path": "upcoming_events.csv",
-     "rows": 78,
-     "bytes": 5530
+     "rows": 79,
+     "bytes": 5577
     }
    ]
   },
