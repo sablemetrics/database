@@ -81,23 +81,34 @@
   },
   {
    "table": "formats.csv",
-   "rows": 4,
+   "rows": 5,
    "files": [
     {
      "path": "formats.csv",
-     "rows": 4,
-     "bytes": 224
+     "rows": 5,
+     "bytes": 277
     }
    ]
   },
   {
    "table": "format_pokemon.csv",
-   "rows": 939,
+   "rows": 1291,
    "files": [
     {
      "path": "format_pokemon.csv",
-     "rows": 939,
-     "bytes": 24282
+     "rows": 1291,
+     "bytes": 33390
+    }
+   ]
+  },
+  {
+   "table": "format_items.csv",
+   "rows": 597,
+   "files": [
+    {
+     "path": "format_items.csv",
+     "rows": 597,
+     "bytes": 15948
     }
    ]
   },
@@ -261,12 +272,12 @@
   },
   {
    "table": "upcoming_events.csv",
-   "rows": 79,
+   "rows": 85,
    "files": [
     {
      "path": "upcoming_events.csv",
-     "rows": 79,
-     "bytes": 5577
+     "rows": 85,
+     "bytes": 5908
     }
    ]
   },

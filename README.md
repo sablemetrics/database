@@ -3,7 +3,7 @@
 The shared database behind the Sablemetrics apps: Pokémon Champions game data and tournament results, as plain CSV
 files (names instead of ids, so they open in any spreadsheet). The apps read it so you don't have to collect it yourself.
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Using it
 
@@ -23,8 +23,9 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [pokemon.csv](data/pokemon.csv) | 352 | Pokémon and Megas: types, base stats, Mega stones |
 | [pokemon_abilities.csv](data/pokemon_abilities.csv) | 730 | Which abilities each Pokémon can have |
 | [learnsets.csv](data/learnsets.csv) | 21,574 | Which moves each Pokémon can learn |
-| [formats.csv](data/formats.csv) | 4 | Formats and regulations, with their official dates |
-| [format_pokemon.csv](data/format_pokemon.csv) | 939 | The Pokémon legal in each regulation |
+| [formats.csv](data/formats.csv) | 5 | Formats and regulations, with their official dates |
+| [format_pokemon.csv](data/format_pokemon.csv) | 1,291 | The Pokémon legal in each regulation |
+| [format_items.csv](data/format_items.csv) | 597 | The items legal in each regulation |
 | [tournaments.csv](data/tournaments.csv) | 668 | Tournaments: date, region, size, top cut |
 | [teams.csv](data/teams.csv) | 30,122 | Each player's result at a tournament: placement, record, opponents' win rates |
 | [team_members/](team_members/) (2 parts) | 177,873 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
@@ -38,7 +39,7 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [ranked_pokemon.csv](data/ranked_pokemon.csv) | 1,566 | Each snapshot's Pokémon ranking |
 | [ranked_detail.csv](data/ranked_detail.csv) | 64,986 | Each ranked Pokémon's most used moves, items, abilities, natures (with shares) and teammates |
 | [ranked_spreads.csv](data/ranked_spreads.csv) | 45,203 | Each ranked Pokémon's most used stat point spreads, with shares |
-| [upcoming_events.csv](data/upcoming_events.csv) | 79 | Upcoming official events: name, dates, place |
+| [upcoming_events.csv](data/upcoming_events.csv) | 85 | Upcoming official events: name, dates, place |
 | [localized_names.csv](data/localized_names.csv) | 10,293 | Pokémon, moves, abilities, items, natures and types in Spanish, French, German, Italian, Japanese, Korean and Chinese (official names, with the game's short text where there is one) |
 
 Every file is UTF-8 CSV with a header row and LF line endings. A large table is split into parts of at most 20 MB
