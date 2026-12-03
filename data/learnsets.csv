@@ -170,6 +170,7 @@ absol,Perish Song
 absol,Phantom Force
 absol,Play Rough
 absol,Protect
+absol,Psych Up
 absol,Psycho Cut
 absol,Quick Attack
 absol,Rain Dance
@@ -242,6 +243,7 @@ absol-mega,Perish Song
 absol-mega,Phantom Force
 absol-mega,Play Rough
 absol-mega,Protect
+absol-mega,Psych Up
 absol-mega,Psycho Cut
 absol-mega,Quick Attack
 absol-mega,Rain Dance
@@ -314,6 +316,7 @@ absol-mega-z,Perish Song
 absol-mega-z,Phantom Force
 absol-mega-z,Play Rough
 absol-mega-z,Protect
+absol-mega-z,Psych Up
 absol-mega-z,Psycho Cut
 absol-mega-z,Quick Attack
 absol-mega-z,Rain Dance
@@ -751,6 +754,7 @@ alakazam,Mega Kick
 alakazam,Nasty Plot
 alakazam,Power Swap
 alakazam,Protect
+alakazam,Psych Up
 alakazam,Psychic
 alakazam,Psychic Terrain
 alakazam,Psycho Cut
@@ -811,6 +815,7 @@ alakazam-mega,Mega Kick
 alakazam-mega,Nasty Plot
 alakazam-mega,Power Swap
 alakazam-mega,Protect
+alakazam-mega,Psych Up
 alakazam-mega,Psychic
 alakazam-mega,Psychic Terrain
 alakazam-mega,Psycho Cut
@@ -931,6 +936,7 @@ altaria,Play Rough
 altaria,Pluck
 altaria,Power Swap
 altaria,Protect
+altaria,Psych Up
 altaria,Rain Dance
 altaria,Rest
 altaria,Roar
@@ -996,6 +1002,7 @@ altaria-mega,Play Rough
 altaria-mega,Pluck
 altaria-mega,Power Swap
 altaria-mega,Protect
+altaria-mega,Psych Up
 altaria-mega,Rain Dance
 altaria-mega,Rest
 altaria-mega,Roar
@@ -1193,6 +1200,7 @@ annihilape,Overheat
 annihilape,Phantom Force
 annihilape,Poison Jab
 annihilape,Protect
+annihilape,Psych Up
 annihilape,Rage Fist
 annihilape,Rain Dance
 annihilape,Rest
@@ -1821,6 +1829,7 @@ audino,Low Kick
 audino,Mega Kick
 audino,Misty Terrain
 audino,Protect
+audino,Psych Up
 audino,Psychic
 audino,Psyshock
 audino,Rain Dance
@@ -1890,6 +1899,7 @@ audino-mega,Low Kick
 audino-mega,Mega Kick
 audino-mega,Misty Terrain
 audino-mega,Protect
+audino-mega,Psych Up
 audino-mega,Psychic
 audino-mega,Psyshock
 audino-mega,Rain Dance
@@ -2796,6 +2806,7 @@ beedrill,Pollen Puff
 beedrill,Pounce
 beedrill,Protect
 beedrill,Rest
+beedrill,Roost
 beedrill,Round
 beedrill,Screech
 beedrill,Skitter Smack
@@ -2849,6 +2860,7 @@ beedrill-mega,Pollen Puff
 beedrill-mega,Pounce
 beedrill-mega,Protect
 beedrill-mega,Rest
+beedrill-mega,Roost
 beedrill-mega,Round
 beedrill-mega,Screech
 beedrill-mega,Skitter Smack
@@ -3364,6 +3376,7 @@ castform,Hydro Pump
 castform,Ice Beam
 castform,Icy Wind
 castform,Protect
+castform,Psych Up
 castform,Rain Dance
 castform,Rest
 castform,Round
@@ -3401,6 +3414,7 @@ castform-rainy,Hydro Pump
 castform-rainy,Ice Beam
 castform-rainy,Icy Wind
 castform-rainy,Protect
+castform-rainy,Psych Up
 castform-rainy,Rain Dance
 castform-rainy,Rest
 castform-rainy,Round
@@ -3438,6 +3452,7 @@ castform-snowy,Hydro Pump
 castform-snowy,Ice Beam
 castform-snowy,Icy Wind
 castform-snowy,Protect
+castform-snowy,Psych Up
 castform-snowy,Rain Dance
 castform-snowy,Rest
 castform-snowy,Round
@@ -3475,6 +3490,7 @@ castform-sunny,Hydro Pump
 castform-sunny,Ice Beam
 castform-sunny,Icy Wind
 castform-sunny,Protect
+castform-sunny,Psych Up
 castform-sunny,Rain Dance
 castform-sunny,Rest
 castform-sunny,Round
@@ -4476,6 +4492,62 @@ clefable-mega,Water Pulse
 clefable-mega,Wish
 clefable-mega,Wonder Room
 clefable-mega,Zen Headbutt
+cobalion,Aerial Ace
+cobalion,Air Slash
+cobalion,Aura Sphere
+cobalion,Body Press
+cobalion,Body Slam
+cobalion,Bounce
+cobalion,Brick Break
+cobalion,Calm Mind
+cobalion,Close Combat
+cobalion,Coaching
+cobalion,Double-Edge
+cobalion,Endure
+cobalion,Facade
+cobalion,Flash Cannon
+cobalion,Focus Blast
+cobalion,Giga Impact
+cobalion,Heavy Slam
+cobalion,Helping Hand
+cobalion,Hyper Beam
+cobalion,Iron Defense
+cobalion,Iron Head
+cobalion,Megahorn
+cobalion,Metal Burst
+cobalion,Metal Sound
+cobalion,Poison Jab
+cobalion,Protect
+cobalion,Psych Up
+cobalion,Quick Attack
+cobalion,Quick Guard
+cobalion,Rain Dance
+cobalion,Reflect
+cobalion,Rest
+cobalion,Reversal
+cobalion,Roar
+cobalion,Round
+cobalion,Sacred Sword
+cobalion,Safeguard
+cobalion,Sandstorm
+cobalion,Scary Face
+cobalion,Sleep Talk
+cobalion,Smart Strike
+cobalion,Snore
+cobalion,Stealth Rock
+cobalion,Steel Beam
+cobalion,Stone Edge
+cobalion,Substitute
+cobalion,Sunny Day
+cobalion,Superpower
+cobalion,Swords Dance
+cobalion,Taunt
+cobalion,Thunder Wave
+cobalion,Upper Hand
+cobalion,Vacuum Wave
+cobalion,Volt Switch
+cobalion,X-Scissor
+cobalion,Zen Headbutt
 cofagrigus,Ally Switch
 cofagrigus,Attract
 cofagrigus,Body Press
@@ -4509,6 +4581,7 @@ cofagrigus,Poltergeist
 cofagrigus,Power Split
 cofagrigus,Power Swap
 cofagrigus,Protect
+cofagrigus,Psych Up
 cofagrigus,Psychic
 cofagrigus,Rain Dance
 cofagrigus,Rest
@@ -4772,6 +4845,52 @@ crabominable-mega,Thunder Punch
 crabominable-mega,Upper Hand
 crabominable-mega,Wide Guard
 crabominable-mega,Zen Headbutt
+cryogonal,Acid Armor
+cryogonal,Acrobatics
+cryogonal,Ancient Power
+cryogonal,Aurora Veil
+cryogonal,Avalanche
+cryogonal,Bind
+cryogonal,Blizzard
+cryogonal,Body Slam
+cryogonal,Chilling Water
+cryogonal,Confuse Ray
+cryogonal,Endure
+cryogonal,Explosion
+cryogonal,Facade
+cryogonal,Flash Cannon
+cryogonal,Freeze-Dry
+cryogonal,Frost Breath
+cryogonal,Giga Impact
+cryogonal,Haze
+cryogonal,Hyper Beam
+cryogonal,Ice Beam
+cryogonal,Ice Shard
+cryogonal,Ice Spinner
+cryogonal,Icicle Spear
+cryogonal,Icy Wind
+cryogonal,Iron Defense
+cryogonal,Light Screen
+cryogonal,Night Slash
+cryogonal,Poison Jab
+cryogonal,Protect
+cryogonal,Rain Dance
+cryogonal,Rapid Spin
+cryogonal,Recover
+cryogonal,Reflect
+cryogonal,Rest
+cryogonal,Round
+cryogonal,Scary Face
+cryogonal,Self-Destruct
+cryogonal,Sheer Cold
+cryogonal,Slash
+cryogonal,Sleep Talk
+cryogonal,Snore
+cryogonal,Snowscape
+cryogonal,Solar Beam
+cryogonal,Substitute
+cryogonal,Triple Axel
+cryogonal,Water Pulse
 decidueye,Acrobatics
 decidueye,Aerial Ace
 decidueye,Air Cutter
@@ -5157,6 +5276,46 @@ diggersby,U-turn
 diggersby,Uproar
 diggersby,Wild Charge
 ditto,Transform
+dondozo,Aqua Tail
+dondozo,Avalanche
+dondozo,Body Press
+dondozo,Body Slam
+dondozo,Bulldoze
+dondozo,Chilling Water
+dondozo,Crunch
+dondozo,Curse
+dondozo,Dive
+dondozo,Double-Edge
+dondozo,Earthquake
+dondozo,Endure
+dondozo,Facade
+dondozo,Flail
+dondozo,Giga Impact
+dondozo,Heavy Slam
+dondozo,Hydro Pump
+dondozo,Hyper Beam
+dondozo,Ice Fang
+dondozo,Iron Tail
+dondozo,Liquidation
+dondozo,Noble Roar
+dondozo,Order Up
+dondozo,Outrage
+dondozo,Protect
+dondozo,Rain Dance
+dondozo,Rest
+dondozo,Rock Slide
+dondozo,Scary Face
+dondozo,Sleep Talk
+dondozo,Soak
+dondozo,Stomping Tantrum
+dondozo,Substitute
+dondozo,Surf
+dondozo,Thrash
+dondozo,Tickle
+dondozo,Water Pulse
+dondozo,Waterfall
+dondozo,Wave Crash
+dondozo,Zen Headbutt
 dragalge,Acid Armor
 dragalge,Acid Spray
 dragalge,Aqua Tail
@@ -5530,6 +5689,7 @@ drampa,Light Screen
 drampa,Outrage
 drampa,Play Rough
 drampa,Protect
+drampa,Psych Up
 drampa,Rain Dance
 drampa,Rest
 drampa,Rock Slide
@@ -5596,6 +5756,7 @@ drampa-mega,Light Screen
 drampa-mega,Outrage
 drampa-mega,Play Rough
 drampa-mega,Protect
+drampa-mega,Psych Up
 drampa-mega,Rain Dance
 drampa-mega,Rest
 drampa-mega,Rock Slide
@@ -5830,6 +5991,7 @@ emboar,Round
 emboar,Scald
 emboar,Scary Face
 emboar,Scorching Sands
+emboar,Slack Off
 emboar,Sleep Talk
 emboar,Smack Down
 emboar,Snore
@@ -5909,6 +6071,7 @@ emboar-mega,Round
 emboar-mega,Scald
 emboar-mega,Scary Face
 emboar-mega,Scorching Sands
+emboar-mega,Slack Off
 emboar-mega,Sleep Talk
 emboar-mega,Smack Down
 emboar-mega,Snore
@@ -5968,6 +6131,7 @@ emolga,Snore
 emolga,Solar Beam
 emolga,Speed Swap
 emolga,Substitute
+emolga,Tailwind
 emolga,Taunt
 emolga,Thunder
 emolga,Thunder Wave
@@ -6142,6 +6306,7 @@ espeon,Light Screen
 espeon,Magic Room
 espeon,Morning Sun
 espeon,Mud-Slap
+espeon,Play Rough
 espeon,Power Gem
 espeon,Power Swap
 espeon,Protect
@@ -6670,6 +6835,55 @@ feraligatr-mega,Uproar
 feraligatr-mega,Water Pulse
 feraligatr-mega,Waterfall
 feraligatr-mega,Whirlpool
+flamigo,Acrobatics
+flamigo,Aerial Ace
+flamigo,Agility
+flamigo,Air Cutter
+flamigo,Air Slash
+flamigo,Brave Bird
+flamigo,Bulk Up
+flamigo,Chilling Water
+flamigo,Close Combat
+flamigo,Copycat
+flamigo,Detect
+flamigo,Double Team
+flamigo,Dual Wingbeat
+flamigo,Endeavor
+flamigo,Endure
+flamigo,Facade
+flamigo,Feather Dance
+flamigo,Feint
+flamigo,Fling
+flamigo,Fly
+flamigo,Focus Energy
+flamigo,Giga Impact
+flamigo,Hurricane
+flamigo,Hyper Beam
+flamigo,Liquidation
+flamigo,Low Kick
+flamigo,Low Sweep
+flamigo,Lunge
+flamigo,Mega Kick
+flamigo,Payback
+flamigo,Pounce
+flamigo,Protect
+flamigo,Psych Up
+flamigo,Quick Guard
+flamigo,Rest
+flamigo,Reversal
+flamigo,Roost
+flamigo,Sky Attack
+flamigo,Sleep Talk
+flamigo,Substitute
+flamigo,Swords Dance
+flamigo,Tailwind
+flamigo,Taunt
+flamigo,Thief
+flamigo,Throat Chop
+flamigo,U-turn
+flamigo,Upper Hand
+flamigo,Water Pulse
+flamigo,Wide Guard
 flapple,Acid Spray
 flapple,Acrobatics
 flapple,Aerial Ace
@@ -6749,6 +6963,7 @@ flareon,Last Resort
 flareon,Lava Plume
 flareon,Mud-Slap
 flareon,Overheat
+flareon,Play Rough
 flareon,Protect
 flareon,Quick Attack
 flareon,Rain Dance
@@ -6899,6 +7114,84 @@ florges,Tearful Look
 florges,Trailblaze
 florges,Trick
 florges,Wish
+flygon,Aerial Ace
+flygon,Agility
+flygon,Air Cutter
+flygon,Air Slash
+flygon,Alluring Voice
+flygon,Attract
+flygon,Bite
+flygon,Body Slam
+flygon,Boomburst
+flygon,Breaking Swipe
+flygon,Brutal Swing
+flygon,Bug Bite
+flygon,Bug Buzz
+flygon,Bulldoze
+flygon,Crunch
+flygon,Dig
+flygon,Double-Edge
+flygon,Draco Meteor
+flygon,Dragon Cheer
+flygon,Dragon Claw
+flygon,Dragon Dance
+flygon,Dragon Pulse
+flygon,Dragon Rush
+flygon,Dragon Tail
+flygon,Dual Wingbeat
+flygon,Earth Power
+flygon,Earthquake
+flygon,Endure
+flygon,Facade
+flygon,Feint
+flygon,Fire Blast
+flygon,Fire Punch
+flygon,Fire Spin
+flygon,First Impression
+flygon,Fissure
+flygon,Flail
+flygon,Flamethrower
+flygon,Fly
+flygon,Focus Energy
+flygon,Giga Drain
+flygon,Giga Impact
+flygon,Heat Wave
+flygon,Helping Hand
+flygon,Hyper Beam
+flygon,Iron Tail
+flygon,Mega Kick
+flygon,Mud Shot
+flygon,Mud-Slap
+flygon,Outrage
+flygon,Protect
+flygon,Psychic Noise
+flygon,Quick Attack
+flygon,Rest
+flygon,Rock Slide
+flygon,Rock Tomb
+flygon,Roost
+flygon,Round
+flygon,Sand Tomb
+flygon,Sandstorm
+flygon,Scale Shot
+flygon,Scorching Sands
+flygon,Screech
+flygon,Sleep Talk
+flygon,Snore
+flygon,Solar Beam
+flygon,Stealth Rock
+flygon,Steel Wing
+flygon,Stone Edge
+flygon,Struggle Bug
+flygon,Substitute
+flygon,Sunny Day
+flygon,Superpower
+flygon,Tailwind
+flygon,Throat Chop
+flygon,Thunder Punch
+flygon,U-turn
+flygon,Uproar
+flygon,Vacuum Wave
 forretress,Body Press
 forretress,Body Slam
 forretress,Bug Bite
@@ -8032,6 +8325,7 @@ glaceon,Last Resort
 glaceon,Mirror Coat
 glaceon,Mud Shot
 glaceon,Mud-Slap
+glaceon,Play Rough
 glaceon,Protect
 glaceon,Quick Attack
 glaceon,Rain Dance
@@ -9039,6 +9333,61 @@ gourgeist-super,Trick Room
 gourgeist-super,Trick-or-Treat
 gourgeist-super,Will-O-Wisp
 gourgeist-super,Worry Seed
+grafaiai,Acid Spray
+grafaiai,Acrobatics
+grafaiai,Baton Pass
+grafaiai,Bite
+grafaiai,Copycat
+grafaiai,Cross Poison
+grafaiai,Dig
+grafaiai,Doodle
+grafaiai,Double-Edge
+grafaiai,Encore
+grafaiai,Endeavor
+grafaiai,Endure
+grafaiai,Facade
+grafaiai,Flatter
+grafaiai,Fling
+grafaiai,Foul Play
+grafaiai,Giga Impact
+grafaiai,Gunk Shot
+grafaiai,Helping Hand
+grafaiai,Knock Off
+grafaiai,Low Kick
+grafaiai,Low Sweep
+grafaiai,Mud Shot
+grafaiai,Mud-Slap
+grafaiai,Nasty Plot
+grafaiai,Parting Shot
+grafaiai,Poison Fang
+grafaiai,Poison Jab
+grafaiai,Pounce
+grafaiai,Protect
+grafaiai,Psych Up
+grafaiai,Rain Dance
+grafaiai,Rest
+grafaiai,Scary Face
+grafaiai,Shadow Claw
+grafaiai,Skitter Smack
+grafaiai,Slash
+grafaiai,Sleep Talk
+grafaiai,Sludge Bomb
+grafaiai,Sludge Wave
+grafaiai,Substitute
+grafaiai,Sunny Day
+grafaiai,Super Fang
+grafaiai,Swagger
+grafaiai,Switcheroo
+grafaiai,Swords Dance
+grafaiai,Taunt
+grafaiai,Thief
+grafaiai,Throat Chop
+grafaiai,Toxic
+grafaiai,Toxic Spikes
+grafaiai,Trailblaze
+grafaiai,U-turn
+grafaiai,Venoshock
+grafaiai,X-Scissor
 grapploct,Attract
 grapploct,Bind
 grapploct,Body Slam
@@ -9280,6 +9629,89 @@ grimmsnarl,Trailblaze
 grimmsnarl,Trick
 grimmsnarl,Uproar
 grimmsnarl,Wonder Room
+grumpig,Ally Switch
+grumpig,Amnesia
+grumpig,Belch
+grumpig,Body Press
+grumpig,Body Slam
+grumpig,Bounce
+grumpig,Brick Break
+grumpig,Bulldoze
+grumpig,Calm Mind
+grumpig,Charge Beam
+grumpig,Chilling Water
+grumpig,Confuse Ray
+grumpig,Dazzling Gleam
+grumpig,Dig
+grumpig,Drain Punch
+grumpig,Earth Power
+grumpig,Encore
+grumpig,Endeavor
+grumpig,Endure
+grumpig,Energy Ball
+grumpig,Expanding Force
+grumpig,Extrasensory
+grumpig,Facade
+grumpig,Fire Punch
+grumpig,Flash Cannon
+grumpig,Fling
+grumpig,Focus Blast
+grumpig,Focus Punch
+grumpig,Future Sight
+grumpig,Giga Impact
+grumpig,Grass Knot
+grumpig,Helping Hand
+grumpig,Hyper Beam
+grumpig,Hyper Voice
+grumpig,Hypnosis
+grumpig,Ice Punch
+grumpig,Icy Wind
+grumpig,Imprison
+grumpig,Iron Tail
+grumpig,Light Screen
+grumpig,Low Kick
+grumpig,Low Sweep
+grumpig,Lunge
+grumpig,Mirror Coat
+grumpig,Mud Shot
+grumpig,Mud-Slap
+grumpig,Nasty Plot
+grumpig,Night Shade
+grumpig,Payback
+grumpig,Power Gem
+grumpig,Protect
+grumpig,Psych Up
+grumpig,Psychic
+grumpig,Psychic Noise
+grumpig,Psychic Terrain
+grumpig,Psyshock
+grumpig,Rain Dance
+grumpig,Reflect
+grumpig,Rest
+grumpig,Round
+grumpig,Seed Bomb
+grumpig,Shadow Ball
+grumpig,Simple Beam
+grumpig,Skill Swap
+grumpig,Sleep Talk
+grumpig,Snarl
+grumpig,Snore
+grumpig,Snowscape
+grumpig,Stomping Tantrum
+grumpig,Stored Power
+grumpig,Substitute
+grumpig,Sunny Day
+grumpig,Taunt
+grumpig,Teeter Dance
+grumpig,Thief
+grumpig,Thunder Punch
+grumpig,Thunder Wave
+grumpig,Trailblaze
+grumpig,Trick
+grumpig,Trick Room
+grumpig,Uproar
+grumpig,Whirlwind
+grumpig,Zen Headbutt
 gyarados,Aqua Tail
 gyarados,Avalanche
 gyarados,Bite
@@ -9621,6 +10053,122 @@ hawlucha-mega,Upper Hand
 hawlucha-mega,Uproar
 hawlucha-mega,X-Scissor
 hawlucha-mega,Zen Headbutt
+heatran,Ancient Power
+heatran,Body Press
+heatran,Body Slam
+heatran,Bulldoze
+heatran,Burning Jealousy
+heatran,Crunch
+heatran,Dark Pulse
+heatran,Dig
+heatran,Dragon Pulse
+heatran,Earth Power
+heatran,Earthquake
+heatran,Endure
+heatran,Facade
+heatran,Fire Blast
+heatran,Fire Fang
+heatran,Fire Spin
+heatran,Flame Charge
+heatran,Flamethrower
+heatran,Flare Blitz
+heatran,Flash Cannon
+heatran,Giga Impact
+heatran,Hard Press
+heatran,Heat Crash
+heatran,Heat Wave
+heatran,Heavy Slam
+heatran,Hyper Beam
+heatran,Iron Defense
+heatran,Iron Head
+heatran,Lava Plume
+heatran,Lunge
+heatran,Magma Storm
+heatran,Metal Sound
+heatran,Overheat
+heatran,Payback
+heatran,Pounce
+heatran,Power Gem
+heatran,Protect
+heatran,Rest
+heatran,Rock Blast
+heatran,Rock Slide
+heatran,Rock Tomb
+heatran,Round
+heatran,Sandstorm
+heatran,Scary Face
+heatran,Scorching Sands
+heatran,Self-Destruct
+heatran,Sleep Talk
+heatran,Snore
+heatran,Solar Beam
+heatran,Stealth Rock
+heatran,Steel Beam
+heatran,Stomping Tantrum
+heatran,Stone Edge
+heatran,Substitute
+heatran,Sunny Day
+heatran,Taunt
+heatran,Uproar
+heatran,Will-O-Wisp
+heatran-mega,Ancient Power
+heatran-mega,Body Press
+heatran-mega,Body Slam
+heatran-mega,Bulldoze
+heatran-mega,Burning Jealousy
+heatran-mega,Crunch
+heatran-mega,Dark Pulse
+heatran-mega,Dig
+heatran-mega,Dragon Pulse
+heatran-mega,Earth Power
+heatran-mega,Earthquake
+heatran-mega,Endure
+heatran-mega,Facade
+heatran-mega,Fire Blast
+heatran-mega,Fire Fang
+heatran-mega,Fire Spin
+heatran-mega,Flame Charge
+heatran-mega,Flamethrower
+heatran-mega,Flare Blitz
+heatran-mega,Flash Cannon
+heatran-mega,Giga Impact
+heatran-mega,Hard Press
+heatran-mega,Heat Crash
+heatran-mega,Heat Wave
+heatran-mega,Heavy Slam
+heatran-mega,Hyper Beam
+heatran-mega,Iron Defense
+heatran-mega,Iron Head
+heatran-mega,Lava Plume
+heatran-mega,Lunge
+heatran-mega,Magma Storm
+heatran-mega,Metal Sound
+heatran-mega,Overheat
+heatran-mega,Payback
+heatran-mega,Pounce
+heatran-mega,Power Gem
+heatran-mega,Protect
+heatran-mega,Rest
+heatran-mega,Rock Blast
+heatran-mega,Rock Slide
+heatran-mega,Rock Tomb
+heatran-mega,Round
+heatran-mega,Sandstorm
+heatran-mega,Scary Face
+heatran-mega,Scorching Sands
+heatran-mega,Self-Destruct
+heatran-mega,Sleep Talk
+heatran-mega,Snore
+heatran-mega,Solar Beam
+heatran-mega,Stealth Rock
+heatran-mega,Steel Beam
+heatran-mega,Stomping Tantrum
+heatran-mega,Stone Edge
+heatran-mega,Substitute
+heatran-mega,Sunny Day
+heatran-mega,Taunt
+heatran-mega,Uproar
+heatran-mega,Will-O-Wisp
 heliolisk,Agility
 heliolisk,Ally Switch
 heliolisk,Attract
@@ -10156,6 +10704,7 @@ hydreigon,Rest
 hydreigon,Roar
 hydreigon,Rock Slide
 hydreigon,Rock Tomb
+hydreigon,Roost
 hydreigon,Round
 hydreigon,Scale Shot
 hydreigon,Scary Face
@@ -10535,6 +11084,7 @@ jolteon,Light Screen
 jolteon,Metal Sound
 jolteon,Mud-Slap
 jolteon,Pin Missile
+jolteon,Play Rough
 jolteon,Protect
 jolteon,Quick Attack
 jolteon,Rain Dance
@@ -10693,6 +11243,64 @@ kangaskhan-mega,Thunder Punch
 kangaskhan-mega,Thunderbolt
 kangaskhan-mega,Uproar
 kangaskhan-mega,Whirlpool
+kecleon,Aerial Ace
+kecleon,Ancient Power
+kecleon,Attract
+kecleon,Bind
+kecleon,Blizzard
+kecleon,Body Slam
+kecleon,Brick Break
+kecleon,Charge Beam
+kecleon,Dig
+kecleon,Drain Punch
+kecleon,Endure
+kecleon,Facade
+kecleon,Fake Out
+kecleon,Feint
+kecleon,Fire Blast
+kecleon,Fire Punch
+kecleon,First Impression
+kecleon,Flamethrower
+kecleon,Fling
+kecleon,Foul Play
+kecleon,Grass Knot
+kecleon,Ice Beam
+kecleon,Ice Punch
+kecleon,Icy Wind
+kecleon,Iron Tail
+kecleon,Knock Off
+kecleon,Low Kick
+kecleon,Mega Kick
+kecleon,Nasty Plot
+kecleon,Power Whip
+kecleon,Protect
+kecleon,Rain Dance
+kecleon,Rest
+kecleon,Rock Slide
+kecleon,Rock Tomb
+kecleon,Round
+kecleon,Scale Shot
+kecleon,Screech
+kecleon,Shadow Ball
+kecleon,Shadow Claw
+kecleon,Shadow Sneak
+kecleon,Skill Swap
+kecleon,Slash
+kecleon,Sleep Talk
+kecleon,Snore
+kecleon,Solar Beam
+kecleon,Stealth Rock
+kecleon,Substitute
+kecleon,Sucker Punch
+kecleon,Sunny Day
+kecleon,Thief
+kecleon,Thunder
+kecleon,Thunder Punch
+kecleon,Thunder Wave
+kecleon,Thunderbolt
+kecleon,Trick
+kecleon,Trick Room
+kecleon,Wonder Room
 kingambit,Aerial Ace
 kingambit,Air Slash
 kingambit,Assurance
@@ -11008,6 +11616,328 @@ krookodile,Throat Chop
 krookodile,Thunder Fang
 krookodile,Torment
 krookodile,Uproar
+latias,Aerial Ace
+latias,Agility
+latias,Air Cutter
+latias,Air Slash
+latias,Alluring Voice
+latias,Aura Sphere
+latias,Baton Pass
+latias,Body Slam
+latias,Breaking Swipe
+latias,Bulldoze
+latias,Calm Mind
+latias,Charge Beam
+latias,Charm
+latias,Chilling Water
+latias,Dive
+latias,Double-Edge
+latias,Draco Meteor
+latias,Dragon Cheer
+latias,Dragon Claw
+latias,Dragon Dance
+latias,Dragon Pulse
+latias,Draining Kiss
+latias,Dual Wingbeat
+latias,Earthquake
+latias,Endure
+latias,Energy Ball
+latias,Facade
+latias,Fly
+latias,Future Sight
+latias,Giga Impact
+latias,Grass Knot
+latias,Guard Split
+latias,Heal Pulse
+latias,Healing Wish
+latias,Helping Hand
+latias,Hyper Beam
+latias,Ice Beam
+latias,Icy Wind
+latias,Light Screen
+latias,Liquidation
+latias,Magic Room
+latias,Mist Ball
+latias,Mystical Fire
+latias,Outrage
+latias,Protect
+latias,Psych Up
+latias,Psychic
+latias,Psycho Cut
+latias,Psyshock
+latias,Rain Dance
+latias,Recover
+latias,Reflect
+latias,Reflect Type
+latias,Rest
+latias,Roar
+latias,Round
+latias,Safeguard
+latias,Sandstorm
+latias,Scale Shot
+latias,Shadow Ball
+latias,Shadow Claw
+latias,Sleep Talk
+latias,Snore
+latias,Solar Beam
+latias,Steel Wing
+latias,Stored Power
+latias,Substitute
+latias,Sunny Day
+latias,Surf
+latias,Tailwind
+latias,Thunder
+latias,Thunder Wave
+latias,Thunderbolt
+latias,Tri Attack
+latias,Trick
+latias,Water Pulse
+latias,Waterfall
+latias,Weather Ball
+latias,Whirlpool
+latias,Wish
+latias,Zen Headbutt
+latias-mega,Aerial Ace
+latias-mega,Agility
+latias-mega,Air Cutter
+latias-mega,Air Slash
+latias-mega,Alluring Voice
+latias-mega,Aura Sphere
+latias-mega,Baton Pass
+latias-mega,Body Slam
+latias-mega,Breaking Swipe
+latias-mega,Bulldoze
+latias-mega,Calm Mind
+latias-mega,Charge Beam
+latias-mega,Charm
+latias-mega,Chilling Water
+latias-mega,Dive
+latias-mega,Double-Edge
+latias-mega,Draco Meteor
+latias-mega,Dragon Cheer
+latias-mega,Dragon Claw
+latias-mega,Dragon Dance
+latias-mega,Dragon Pulse
+latias-mega,Draining Kiss
+latias-mega,Dual Wingbeat
+latias-mega,Earthquake
+latias-mega,Endure
+latias-mega,Energy Ball
+latias-mega,Facade
+latias-mega,Fly
+latias-mega,Future Sight
+latias-mega,Giga Impact
+latias-mega,Grass Knot
+latias-mega,Guard Split
+latias-mega,Heal Pulse
+latias-mega,Healing Wish
+latias-mega,Helping Hand
+latias-mega,Hyper Beam
+latias-mega,Ice Beam
+latias-mega,Icy Wind
+latias-mega,Light Screen
+latias-mega,Liquidation
+latias-mega,Magic Room
+latias-mega,Mist Ball
+latias-mega,Mystical Fire
+latias-mega,Outrage
+latias-mega,Protect
+latias-mega,Psych Up
+latias-mega,Psychic
+latias-mega,Psycho Cut
+latias-mega,Psyshock
+latias-mega,Rain Dance
+latias-mega,Recover
+latias-mega,Reflect
+latias-mega,Reflect Type
+latias-mega,Rest
+latias-mega,Roar
+latias-mega,Round
+latias-mega,Safeguard
+latias-mega,Sandstorm
+latias-mega,Scale Shot
+latias-mega,Shadow Ball
+latias-mega,Shadow Claw
+latias-mega,Sleep Talk
+latias-mega,Snore
+latias-mega,Solar Beam
+latias-mega,Steel Wing
+latias-mega,Stored Power
+latias-mega,Substitute
+latias-mega,Sunny Day
+latias-mega,Surf
+latias-mega,Tailwind
+latias-mega,Thunder
+latias-mega,Thunder Wave
+latias-mega,Thunderbolt
+latias-mega,Tri Attack
+latias-mega,Trick
+latias-mega,Water Pulse
+latias-mega,Waterfall
+latias-mega,Weather Ball
+latias-mega,Whirlpool
+latias-mega,Wish
+latias-mega,Zen Headbutt
+latios,Aerial Ace
+latios,Agility
+latios,Air Cutter
+latios,Air Slash
+latios,Ally Switch
+latios,Aura Sphere
+latios,Baton Pass
+latios,Body Slam
+latios,Breaking Swipe
+latios,Bulldoze
+latios,Calm Mind
+latios,Charge Beam
+latios,Chilling Water
+latios,Dive
+latios,Double-Edge
+latios,Draco Meteor
+latios,Dragon Cheer
+latios,Dragon Claw
+latios,Dragon Dance
+latios,Dragon Pulse
+latios,Dual Wingbeat
+latios,Earthquake
+latios,Endure
+latios,Energy Ball
+latios,Facade
+latios,Flip Turn
+latios,Fly
+latios,Future Sight
+latios,Giga Impact
+latios,Grass Knot
+latios,Heal Pulse
+latios,Helping Hand
+latios,Hyper Beam
+latios,Ice Beam
+latios,Icy Wind
+latios,Light Screen
+latios,Liquidation
+latios,Luster Purge
+latios,Memento
+latios,Mystical Fire
+latios,Outrage
+latios,Power Split
+latios,Protect
+latios,Psych Up
+latios,Psychic
+latios,Psychic Noise
+latios,Psycho Cut
+latios,Psyshock
+latios,Rain Dance
+latios,Recover
+latios,Reflect
+latios,Rest
+latios,Roar
+latios,Round
+latios,Safeguard
+latios,Sandstorm
+latios,Scale Shot
+latios,Shadow Ball
+latios,Shadow Claw
+latios,Simple Beam
+latios,Sleep Talk
+latios,Snore
+latios,Solar Beam
+latios,Steel Wing
+latios,Stored Power
+latios,Substitute
+latios,Sunny Day
+latios,Surf
+latios,Tailwind
+latios,Thunder
+latios,Thunder Wave
+latios,Thunderbolt
+latios,Tri Attack
+latios,Trick
+latios,Water Pulse
+latios,Waterfall
+latios,Weather Ball
+latios,Wish
+latios,Wonder Room
+latios,Zen Headbutt
+latios-mega,Aerial Ace
+latios-mega,Agility
+latios-mega,Air Cutter
+latios-mega,Air Slash
+latios-mega,Ally Switch
+latios-mega,Aura Sphere
+latios-mega,Baton Pass
+latios-mega,Body Slam
+latios-mega,Breaking Swipe
+latios-mega,Bulldoze
+latios-mega,Calm Mind
+latios-mega,Charge Beam
+latios-mega,Chilling Water
+latios-mega,Dive
+latios-mega,Double-Edge
+latios-mega,Draco Meteor
+latios-mega,Dragon Cheer
+latios-mega,Dragon Claw
+latios-mega,Dragon Dance
+latios-mega,Dragon Pulse
+latios-mega,Dual Wingbeat
+latios-mega,Earthquake
+latios-mega,Endure
+latios-mega,Energy Ball
+latios-mega,Facade
+latios-mega,Flip Turn
+latios-mega,Fly
+latios-mega,Future Sight
+latios-mega,Giga Impact
+latios-mega,Grass Knot
+latios-mega,Heal Pulse
+latios-mega,Helping Hand
+latios-mega,Hyper Beam
+latios-mega,Ice Beam
+latios-mega,Icy Wind
+latios-mega,Light Screen
+latios-mega,Liquidation
+latios-mega,Luster Purge
+latios-mega,Memento
+latios-mega,Mystical Fire
+latios-mega,Outrage
+latios-mega,Power Split
+latios-mega,Protect
+latios-mega,Psych Up
+latios-mega,Psychic
+latios-mega,Psychic Noise
+latios-mega,Psycho Cut
+latios-mega,Psyshock
+latios-mega,Rain Dance
+latios-mega,Recover
+latios-mega,Reflect
+latios-mega,Rest
+latios-mega,Roar
+latios-mega,Round
+latios-mega,Safeguard
+latios-mega,Sandstorm
+latios-mega,Scale Shot
+latios-mega,Shadow Ball
+latios-mega,Shadow Claw
+latios-mega,Simple Beam
+latios-mega,Sleep Talk
+latios-mega,Snore
+latios-mega,Solar Beam
+latios-mega,Steel Wing
+latios-mega,Stored Power
+latios-mega,Substitute
+latios-mega,Sunny Day
+latios-mega,Surf
+latios-mega,Tailwind
+latios-mega,Thunder
+latios-mega,Thunder Wave
+latios-mega,Thunderbolt
+latios-mega,Tri Attack
+latios-mega,Trick
+latios-mega,Water Pulse
+latios-mega,Waterfall
+latios-mega,Weather Ball
+latios-mega,Wish
+latios-mega,Wonder Room
+latios-mega,Zen Headbutt
 leafeon,Aerial Ace
 leafeon,Alluring Voice
 leafeon,Baby-Doll Eyes
@@ -11043,6 +11973,7 @@ leafeon,Leaf Storm
 leafeon,Leech Seed
 leafeon,Mud Shot
 leafeon,Mud-Slap
+leafeon,Play Rough
 leafeon,Protect
 leafeon,Quick Attack
 leafeon,Rain Dance
@@ -11098,6 +12029,7 @@ liepard,Night Slash
 liepard,Payback
 liepard,Play Rough
 liepard,Protect
+liepard,Psych Up
 liepard,Psychic Fangs
 liepard,Psycho Cut
 liepard,Quick Attack
@@ -12269,6 +13201,7 @@ mawile,Payback
 mawile,Play Rough
 mawile,Poison Fang
 mawile,Protect
+mawile,Psych Up
 mawile,Psychic Fangs
 mawile,Rain Dance
 mawile,Rest
@@ -12340,6 +13273,7 @@ mawile-mega,Payback
 mawile-mega,Play Rough
 mawile-mega,Poison Fang
 mawile-mega,Protect
+mawile-mega,Psych Up
 mawile-mega,Psychic Fangs
 mawile-mega,Rain Dance
 mawile-mega,Rest
@@ -13250,6 +14184,7 @@ mr-mime,Payback
 mr-mime,Power Split
 mr-mime,Power Swap
 mr-mime,Protect
+mr-mime,Psych Up
 mr-mime,Psychic
 mr-mime,Psychic Terrain
 mr-mime,Psyshock
@@ -13451,6 +14386,7 @@ musharna,Moonblast
 musharna,Moonlight
 musharna,Power Swap
 musharna,Protect
+musharna,Psych Up
 musharna,Psychic
 musharna,Psychic Terrain
 musharna,Psyshock
@@ -14805,6 +15741,61 @@ polteageist,Trick
 polteageist,Trick Room
 polteageist,Will-O-Wisp
 polteageist,Wonder Room
+porygon-z,Agility
+porygon-z,Blizzard
+porygon-z,Charge
+porygon-z,Charge Beam
+porygon-z,Confuse Ray
+porygon-z,Conversion
+porygon-z,Conversion 2
+porygon-z,Dark Pulse
+porygon-z,Discharge
+porygon-z,Double-Edge
+porygon-z,Eerie Impulse
+porygon-z,Electroweb
+porygon-z,Endure
+porygon-z,Facade
+porygon-z,Foul Play
+porygon-z,Giga Impact
+porygon-z,Gravity
+porygon-z,Guard Swap
+porygon-z,Hyper Beam
+porygon-z,Ice Beam
+porygon-z,Icy Wind
+porygon-z,Iron Tail
+porygon-z,Lock-On
+porygon-z,Magnet Rise
+porygon-z,Metal Sound
+porygon-z,Nasty Plot
+porygon-z,Power Swap
+porygon-z,Protect
+porygon-z,Psychic
+porygon-z,Psyshock
+porygon-z,Rain Dance
+porygon-z,Recover
+porygon-z,Recycle
+porygon-z,Rest
+porygon-z,Round
+porygon-z,Self-Destruct
+porygon-z,Shadow Ball
+porygon-z,Sleep Talk
+porygon-z,Snore
+porygon-z,Solar Beam
+porygon-z,Speed Swap
+porygon-z,Substitute
+porygon-z,Sunny Day
+porygon-z,Thief
+porygon-z,Thunder
+porygon-z,Thunder Wave
+porygon-z,Thunderbolt
+porygon-z,Tri Attack
+porygon-z,Trick
+porygon-z,Trick Room
+porygon-z,Uproar
+porygon-z,Volt Switch
+porygon-z,Wonder Room
+porygon-z,Zap Cannon
+porygon-z,Zen Headbutt
 primarina,Acrobatics
 primarina,Alluring Voice
 primarina,Amnesia
@@ -15435,6 +16426,310 @@ rampardos,Trailblaze
 rampardos,Uproar
 rampardos,Whirlwind
 rampardos,Zen Headbutt
+regice,Amnesia
+regice,Ancient Power
+regice,Avalanche
+regice,Blizzard
+regice,Body Press
+regice,Body Slam
+regice,Brick Break
+regice,Bulldoze
+regice,Charge Beam
+regice,Curse
+regice,Earthquake
+regice,Endure
+regice,Explosion
+regice,Facade
+regice,Flash Cannon
+regice,Fling
+regice,Focus Blast
+regice,Focus Punch
+regice,Giga Impact
+regice,Gravity
+regice,Hammer Arm
+regice,Heavy Slam
+regice,Hyper Beam
+regice,Ice Beam
+regice,Ice Punch
+regice,Ice Spinner
+regice,Icicle Spear
+regice,Icy Wind
+regice,Iron Head
+regice,Lock-On
+regice,Mega Kick
+regice,Mirror Coat
+regice,Protect
+regice,Psych Up
+regice,Rain Dance
+regice,Rest
+regice,Rock Slide
+regice,Rock Tomb
+regice,Round
+regice,Safeguard
+regice,Self-Destruct
+regice,Sleep Talk
+regice,Snore
+regice,Snowscape
+regice,Stomping Tantrum
+regice,Substitute
+regice,Superpower
+regice,Thunder
+regice,Thunder Punch
+regice,Thunder Wave
+regice,Thunderbolt
+regice,Zap Cannon
+regidrago,Ancient Power
+regidrago,Bite
+regidrago,Body Slam
+regidrago,Breaking Swipe
+regidrago,Crunch
+regidrago,Draco Meteor
+regidrago,Dragon Cheer
+regidrago,Dragon Claw
+regidrago,Dragon Dance
+regidrago,Dragon Energy
+regidrago,Dragon Pulse
+regidrago,Earth Power
+regidrago,Earthquake
+regidrago,Endure
+regidrago,Explosion
+regidrago,Facade
+regidrago,Fire Fang
+regidrago,Focus Energy
+regidrago,Giga Impact
+regidrago,Hammer Arm
+regidrago,Hyper Beam
+regidrago,Ice Fang
+regidrago,Light Screen
+regidrago,Outrage
+regidrago,Protect
+regidrago,Reflect
+regidrago,Rest
+regidrago,Reversal
+regidrago,Round
+regidrago,Safeguard
+regidrago,Scale Shot
+regidrago,Self-Destruct
+regidrago,Sleep Talk
+regidrago,Snore
+regidrago,Substitute
+regidrago,Thrash
+regidrago,Thunder Fang
+regieleki,Acrobatics
+regieleki,Agility
+regieleki,Ancient Power
+regieleki,Assurance
+regieleki,Body Slam
+regieleki,Bounce
+regieleki,Charge
+regieleki,Charge Beam
+regieleki,Eerie Impulse
+regieleki,Electric Terrain
+regieleki,Electro Ball
+regieleki,Electroweb
+regieleki,Endure
+regieleki,Explosion
+regieleki,Extreme Speed
+regieleki,Facade
+regieleki,Giga Impact
+regieleki,Hyper Beam
+regieleki,Light Screen
+regieleki,Lock-On
+regieleki,Magnet Rise
+regieleki,Protect
+regieleki,Rain Dance
+regieleki,Rapid Spin
+regieleki,Reflect
+regieleki,Rest
+regieleki,Rising Voltage
+regieleki,Round
+regieleki,Safeguard
+regieleki,Screech
+regieleki,Self-Destruct
+regieleki,Sleep Talk
+regieleki,Snore
+regieleki,Substitute
+regieleki,Supercell Slam
+regieleki,Thrash
+regieleki,Thunder
+regieleki,Thunder Cage
+regieleki,Thunder Wave
+regieleki,Thunderbolt
+regieleki,Volt Switch
+regieleki,Wild Charge
+regieleki,Zap Cannon
+regigigas,Avalanche
+regigigas,Body Press
+regigigas,Body Slam
+regigigas,Brick Break
+regigigas,Bulldoze
+regigigas,Confuse Ray
+regigigas,Crush Grip
+regigigas,Darkest Lariat
+regigigas,Double-Edge
+regigigas,Drain Punch
+regigigas,Earth Power
+regigigas,Earthquake
+regigigas,Endure
+regigigas,Facade
+regigigas,Fire Punch
+regigigas,Fling
+regigigas,Focus Blast
+regigigas,Focus Punch
+regigigas,Giga Impact
+regigigas,Gravity
+regigigas,Hammer Arm
+regigigas,Hard Press
+regigigas,Heat Crash
+regigigas,Heavy Slam
+regigigas,High Horsepower
+regigigas,Hyper Beam
+regigigas,Ice Punch
+regigigas,Icy Wind
+regigigas,Iron Head
+regigigas,Knock Off
+regigigas,Mega Kick
+regigigas,Payback
+regigigas,Protect
+regigigas,Psych Up
+regigigas,Rain Dance
+regigigas,Rest
+regigigas,Rock Slide
+regigigas,Rock Tomb
+regigigas,Round
+regigigas,Safeguard
+regigigas,Sleep Talk
+regigigas,Smack Down
+regigigas,Snore
+regigigas,Stomping Tantrum
+regigigas,Stone Edge
+regigigas,Substitute
+regigigas,Sunny Day
+regigigas,Superpower
+regigigas,Terrain Pulse
+regigigas,Thunder
+regigigas,Thunder Punch
+regigigas,Thunder Wave
+regigigas,Thunderbolt
+regigigas,Wide Guard
+regigigas,Zen Headbutt
+regirock,Ancient Power
+regirock,Body Press
+regirock,Body Slam
+regirock,Brick Break
+regirock,Bulldoze
+regirock,Charge Beam
+regirock,Counter
+regirock,Curse
+regirock,Dig
+regirock,Double-Edge
+regirock,Drain Punch
+regirock,Earth Power
+regirock,Earthquake
+regirock,Endure
+regirock,Explosion
+regirock,Facade
+regirock,Fire Punch
+regirock,Flash Cannon
+regirock,Fling
+regirock,Focus Blast
+regirock,Focus Punch
+regirock,Giga Impact
+regirock,Gravity
+regirock,Hammer Arm
+regirock,Hard Press
+regirock,Heavy Slam
+regirock,Hyper Beam
+regirock,Ice Punch
+regirock,Iron Defense
+regirock,Iron Head
+regirock,Lock-On
+regirock,Mega Kick
+regirock,Meteor Beam
+regirock,Power Gem
+regirock,Protect
+regirock,Psych Up
+regirock,Rest
+regirock,Rock Blast
+regirock,Rock Slide
+regirock,Rock Tomb
+regirock,Round
+regirock,Safeguard
+regirock,Sand Tomb
+regirock,Sandstorm
+regirock,Self-Destruct
+regirock,Sleep Talk
+regirock,Smack Down
+regirock,Snore
+regirock,Stealth Rock
+regirock,Stomping Tantrum
+regirock,Stone Edge
+regirock,Substitute
+regirock,Sunny Day
+regirock,Superpower
+regirock,Thunder
+regirock,Thunder Punch
+regirock,Thunder Wave
+regirock,Thunderbolt
+regirock,Zap Cannon
+registeel,Amnesia
+registeel,Ancient Power
+registeel,Body Press
+registeel,Body Slam
+registeel,Brick Break
+registeel,Bulldoze
+registeel,Charge Beam
+registeel,Curse
+registeel,Double-Edge
+registeel,Earthquake
+registeel,Endure
+registeel,Explosion
+registeel,Facade
+registeel,Flash Cannon
+registeel,Fling
+registeel,Focus Blast
+registeel,Focus Punch
+registeel,Giga Impact
+registeel,Gravity
+registeel,Hammer Arm
+registeel,Hard Press
+registeel,Heavy Slam
+registeel,Hyper Beam
+registeel,Ice Punch
+registeel,Ice Spinner
+registeel,Iron Defense
+registeel,Iron Head
+registeel,Lock-On
+registeel,Mega Kick
+registeel,Metal Burst
+registeel,Metal Sound
+registeel,Meteor Beam
+registeel,Protect
+registeel,Psych Up
+registeel,Rain Dance
+registeel,Rest
+registeel,Rock Slide
+registeel,Rock Tomb
+registeel,Round
+registeel,Safeguard
+registeel,Sand Tomb
+registeel,Sandstorm
+registeel,Self-Destruct
+registeel,Shadow Claw
+registeel,Sleep Talk
+registeel,Snore
+registeel,Stealth Rock
+registeel,Steel Beam
+registeel,Steel Roller
+registeel,Stomping Tantrum
+registeel,Substitute
+registeel,Sunny Day
+registeel,Superpower
+registeel,Thunder
+registeel,Thunder Punch
+registeel,Thunder Wave
+registeel,Thunderbolt
+registeel,Zap Cannon
 reuniclus,Acid Armor
 reuniclus,Ally Switch
 reuniclus,Attract
@@ -15686,6 +16981,7 @@ roserade,Pin Missile
 roserade,Poison Jab
 roserade,Power Whip
 roserade,Protect
+roserade,Psych Up
 roserade,Rain Dance
 roserade,Rest
 roserade,Round
@@ -15732,6 +17028,7 @@ rotom,Night Shade
 rotom,Pain Split
 rotom,Poltergeist
 rotom,Protect
+rotom,Psych Up
 rotom,Rain Dance
 rotom,Reflect
 rotom,Rest
@@ -15775,6 +17072,7 @@ rotom-fan,Night Shade
 rotom-fan,Pain Split
 rotom-fan,Poltergeist
 rotom-fan,Protect
+rotom-fan,Psych Up
 rotom-fan,Rain Dance
 rotom-fan,Reflect
 rotom-fan,Rest
@@ -15818,6 +17116,7 @@ rotom-frost,Night Shade
 rotom-frost,Pain Split
 rotom-frost,Poltergeist
 rotom-frost,Protect
+rotom-frost,Psych Up
 rotom-frost,Rain Dance
 rotom-frost,Reflect
 rotom-frost,Rest
@@ -15861,6 +17160,7 @@ rotom-heat,Overheat
 rotom-heat,Pain Split
 rotom-heat,Poltergeist
 rotom-heat,Protect
+rotom-heat,Psych Up
 rotom-heat,Rain Dance
 rotom-heat,Reflect
 rotom-heat,Rest
@@ -15904,6 +17204,7 @@ rotom-mow,Night Shade
 rotom-mow,Pain Split
 rotom-mow,Poltergeist
 rotom-mow,Protect
+rotom-mow,Psych Up
 rotom-mow,Rain Dance
 rotom-mow,Reflect
 rotom-mow,Rest
@@ -15947,6 +17248,7 @@ rotom-wash,Night Shade
 rotom-wash,Pain Split
 rotom-wash,Poltergeist
 rotom-wash,Protect
+rotom-wash,Psych Up
 rotom-wash,Rain Dance
 rotom-wash,Reflect
 rotom-wash,Rest
@@ -17289,6 +18591,82 @@ serperior,Synthesis
 serperior,Taunt
 serperior,Trailblaze
 serperior,Wrap
+seviper,Acid Spray
+seviper,Assurance
+seviper,Belch
+seviper,Bite
+seviper,Body Slam
+seviper,Breaking Swipe
+seviper,Brick Break
+seviper,Brutal Swing
+seviper,Bulldoze
+seviper,Coil
+seviper,Crunch
+seviper,Curse
+seviper,Dark Pulse
+seviper,Dig
+seviper,Double-Edge
+seviper,Earthquake
+seviper,Endeavor
+seviper,Endure
+seviper,Facade
+seviper,Feint
+seviper,Final Gambit
+seviper,Fire Fang
+seviper,Flamethrower
+seviper,Gastro Acid
+seviper,Giga Drain
+seviper,Giga Impact
+seviper,Glare
+seviper,Gunk Shot
+seviper,Haze
+seviper,Helping Hand
+seviper,Hyper Beam
+seviper,Ice Fang
+seviper,Iron Head
+seviper,Iron Tail
+seviper,Knock Off
+seviper,Lash Out
+seviper,Night Slash
+seviper,Payback
+seviper,Poison Fang
+seviper,Poison Jab
+seviper,Pounce
+seviper,Power Whip
+seviper,Protect
+seviper,Psychic Fangs
+seviper,Rain Dance
+seviper,Rest
+seviper,Reversal
+seviper,Round
+seviper,Scale Shot
+seviper,Scary Face
+seviper,Screech
+seviper,Seed Bomb
+seviper,Skitter Smack
+seviper,Sleep Talk
+seviper,Sludge Bomb
+seviper,Sludge Wave
+seviper,Snarl
+seviper,Snore
+seviper,Spit Up
+seviper,Stockpile
+seviper,Substitute
+seviper,Sunny Day
+seviper,Swagger
+seviper,Swallow
+seviper,Switcheroo
+seviper,Swords Dance
+seviper,Taunt
+seviper,Thief
+seviper,Throat Chop
+seviper,Thunder Fang
+seviper,Toxic
+seviper,Trailblaze
+seviper,Venoshock
+seviper,Wrap
+seviper,X-Scissor
+seviper,Zen Headbutt
 sharpedo,Agility
 sharpedo,Ancient Power
 sharpedo,Aqua Jet
@@ -18258,6 +19636,7 @@ slurpuff,Light Screen
 slurpuff,Misty Explosion
 slurpuff,Play Rough
 slurpuff,Protect
+slurpuff,Psych Up
 slurpuff,Psychic
 slurpuff,Rain Dance
 slurpuff,Rest
@@ -18449,6 +19828,7 @@ spiritomb,Payback
 spiritomb,Phantom Force
 spiritomb,Poltergeist
 spiritomb,Protect
+spiritomb,Psych Up
 spiritomb,Psychic
 spiritomb,Psyshock
 spiritomb,Rain Dance
@@ -18638,6 +20018,7 @@ starmie,Meteor Beam
 starmie,Minimize
 starmie,Power Gem
 starmie,Protect
+starmie,Psych Up
 starmie,Psychic
 starmie,Psycho Cut
 starmie,Psyshock
@@ -18700,6 +20081,7 @@ starmie-mega,Meteor Beam
 starmie-mega,Minimize
 starmie-mega,Power Gem
 starmie-mega,Protect
+starmie-mega,Psych Up
 starmie-mega,Psychic
 starmie-mega,Psycho Cut
 starmie-mega,Psyshock
@@ -19281,6 +20663,70 @@ talonflame,U-turn
 talonflame,Upper Hand
 talonflame,Whirlwind
 talonflame,Will-O-Wisp
+tatsugiri,Baton Pass
+tatsugiri,Chilling Water
+tatsugiri,Counter
+tatsugiri,Draco Meteor
+tatsugiri,Dragon Cheer
+tatsugiri,Dragon Dance
+tatsugiri,Dragon Pulse
+tatsugiri,Endure
+tatsugiri,Facade
+tatsugiri,Giga Impact
+tatsugiri,Helping Hand
+tatsugiri,Hydro Pump
+tatsugiri,Hyper Beam
+tatsugiri,Icy Wind
+tatsugiri,Lunge
+tatsugiri,Memento
+tatsugiri,Mirror Coat
+tatsugiri,Muddy Water
+tatsugiri,Nasty Plot
+tatsugiri,Outrage
+tatsugiri,Protect
+tatsugiri,Rain Dance
+tatsugiri,Rapid Spin
+tatsugiri,Rest
+tatsugiri,Sleep Talk
+tatsugiri,Soak
+tatsugiri,Substitute
+tatsugiri,Surf
+tatsugiri,Taunt
+tatsugiri,Triple Axel
+tatsugiri,Water Pulse
+tatsugiri,Whirlpool
+tatsugiri-mega,Baton Pass
+tatsugiri-mega,Chilling Water
+tatsugiri-mega,Counter
+tatsugiri-mega,Draco Meteor
+tatsugiri-mega,Dragon Cheer
+tatsugiri-mega,Dragon Dance
+tatsugiri-mega,Dragon Pulse
+tatsugiri-mega,Endure
+tatsugiri-mega,Facade
+tatsugiri-mega,Giga Impact
+tatsugiri-mega,Helping Hand
+tatsugiri-mega,Hydro Pump
+tatsugiri-mega,Hyper Beam
+tatsugiri-mega,Icy Wind
+tatsugiri-mega,Lunge
+tatsugiri-mega,Memento
+tatsugiri-mega,Mirror Coat
+tatsugiri-mega,Muddy Water
+tatsugiri-mega,Nasty Plot
+tatsugiri-mega,Outrage
+tatsugiri-mega,Protect
+tatsugiri-mega,Rain Dance
+tatsugiri-mega,Rapid Spin
+tatsugiri-mega,Rest
+tatsugiri-mega,Sleep Talk
+tatsugiri-mega,Soak
+tatsugiri-mega,Substitute
+tatsugiri-mega,Surf
+tatsugiri-mega,Taunt
+tatsugiri-mega,Triple Axel
+tatsugiri-mega,Water Pulse
+tatsugiri-mega,Whirlpool
 tauros,Assurance
 tauros,Blizzard
 tauros,Body Slam
@@ -19491,6 +20937,59 @@ tauros-paldea-combat,Trailblaze
 tauros-paldea-combat,Uproar
 tauros-paldea-combat,Wild Charge
 tauros-paldea-combat,Zen Headbutt
+terrakion,Aerial Ace
+terrakion,Air Slash
+terrakion,Aura Sphere
+terrakion,Body Slam
+terrakion,Brick Break
+terrakion,Bulldoze
+terrakion,Calm Mind
+terrakion,Close Combat
+terrakion,Coaching
+terrakion,Double-Edge
+terrakion,Earth Power
+terrakion,Earthquake
+terrakion,Endure
+terrakion,Facade
+terrakion,Focus Blast
+terrakion,Giga Impact
+terrakion,Head Smash
+terrakion,Helping Hand
+terrakion,High Horsepower
+terrakion,Hyper Beam
+terrakion,Iron Head
+terrakion,Megahorn
+terrakion,Poison Jab
+terrakion,Protect
+terrakion,Psych Up
+terrakion,Quick Attack
+terrakion,Quick Guard
+terrakion,Reflect
+terrakion,Rest
+terrakion,Reversal
+terrakion,Roar
+terrakion,Rock Blast
+terrakion,Rock Slide
+terrakion,Rock Tomb
+terrakion,Round
+terrakion,Sacred Sword
+terrakion,Safeguard
+terrakion,Sandstorm
+terrakion,Scary Face
+terrakion,Sleep Talk
+terrakion,Smack Down
+terrakion,Smart Strike
+terrakion,Snore
+terrakion,Stealth Rock
+terrakion,Stomping Tantrum
+terrakion,Stone Edge
+terrakion,Substitute
+terrakion,Superpower
+terrakion,Swords Dance
+terrakion,Taunt
+terrakion,Upper Hand
+terrakion,X-Scissor
+terrakion,Zen Headbutt
 thievul,Acrobatics
 thievul,Agility
 thievul,Assurance
@@ -20578,6 +22077,7 @@ umbreon,Mean Look
 umbreon,Moonlight
 umbreon,Mud-Slap
 umbreon,Payback
+umbreon,Play Rough
 umbreon,Protect
 umbreon,Psych Up
 umbreon,Psychic
@@ -20609,6 +22109,7 @@ umbreon,Toxic
 umbreon,Trailblaze
 umbreon,Weather Ball
 umbreon,Wish
+umbreon,Wonder Room
 umbreon,Yawn
 vanilluxe,Acid Armor
 vanilluxe,Ally Switch
@@ -20688,6 +22189,7 @@ vaporeon,Last Resort
 vaporeon,Liquidation
 vaporeon,Mud-Slap
 vaporeon,Muddy Water
+vaporeon,Play Rough
 vaporeon,Protect
 vaporeon,Quick Attack
 vaporeon,Rain Dance
@@ -20996,6 +22498,62 @@ vileplume,Toxic
 vileplume,Trailblaze
 vileplume,Venoshock
 vileplume,Weather Ball
+virizion,Aerial Ace
+virizion,Air Slash
+virizion,Aura Sphere
+virizion,Body Slam
+virizion,Bounce
+virizion,Brick Break
+virizion,Bullet Seed
+virizion,Calm Mind
+virizion,Close Combat
+virizion,Coaching
+virizion,Double-Edge
+virizion,Endure
+virizion,Energy Ball
+virizion,Facade
+virizion,Focus Blast
+virizion,Giga Drain
+virizion,Giga Impact
+virizion,Grass Knot
+virizion,Grassy Glide
+virizion,Helping Hand
+virizion,Horn Leech
+virizion,Hyper Beam
+virizion,Leaf Blade
+virizion,Leaf Storm
+virizion,Light Screen
+virizion,Megahorn
+virizion,Protect
+virizion,Psych Up
+virizion,Quick Attack
+virizion,Quick Guard
+virizion,Reflect
+virizion,Rest
+virizion,Reversal
+virizion,Roar
+virizion,Round
+virizion,Sacred Sword
+virizion,Safeguard
+virizion,Scary Face
+virizion,Seed Bomb
+virizion,Sleep Talk
+virizion,Smart Strike
+virizion,Snore
+virizion,Solar Beam
+virizion,Solar Blade
+virizion,Stone Edge
+virizion,Substitute
+virizion,Sunny Day
+virizion,Superpower
+virizion,Swords Dance
+virizion,Synthesis
+virizion,Taunt
+virizion,Trailblaze
+virizion,Upper Hand
+virizion,Vacuum Wave
+virizion,X-Scissor
+virizion,Zen Headbutt
 vivillon,Acrobatics
 vivillon,Air Cutter
 vivillon,Air Slash
@@ -21192,6 +22750,7 @@ weavile,Night Slash
 weavile,Payback
 weavile,Poison Jab
 weavile,Protect
+weavile,Psych Up
 weavile,Psycho Cut
 weavile,Quick Attack
 weavile,Rain Dance
@@ -21430,6 +22989,84 @@ wyrdeer,Trick Room
 wyrdeer,Uproar
 wyrdeer,Wild Charge
 wyrdeer,Zen Headbutt
+zangoose,Aerial Ace
+zangoose,Agility
+zangoose,Aura Sphere
+zangoose,Baton Pass
+zangoose,Belly Drum
+zangoose,Blizzard
+zangoose,Body Slam
+zangoose,Brick Break
+zangoose,Close Combat
+zangoose,Counter
+zangoose,Crush Claw
+zangoose,Curse
+zangoose,Detect
+zangoose,Dig
+zangoose,Disable
+zangoose,Double Hit
+zangoose,Double-Edge
+zangoose,Endeavor
+zangoose,Endure
+zangoose,Facade
+zangoose,Fake Out
+zangoose,Feint
+zangoose,Final Gambit
+zangoose,Fire Blast
+zangoose,Fire Punch
+zangoose,Flail
+zangoose,Flamethrower
+zangoose,Fling
+zangoose,Focus Blast
+zangoose,Focus Punch
+zangoose,Giga Impact
+zangoose,Grass Knot
+zangoose,Gunk Shot
+zangoose,Helping Hand
+zangoose,Hyper Beam
+zangoose,Ice Beam
+zangoose,Ice Punch
+zangoose,Icy Wind
+zangoose,Iron Tail
+zangoose,Knock Off
+zangoose,Low Kick
+zangoose,Low Sweep
+zangoose,Night Slash
+zangoose,Payback
+zangoose,Poison Jab
+zangoose,Power Trip
+zangoose,Protect
+zangoose,Quick Attack
+zangoose,Quick Guard
+zangoose,Rain Dance
+zangoose,Rest
+zangoose,Reversal
+zangoose,Roar
+zangoose,Rock Slide
+zangoose,Rock Tomb
+zangoose,Round
+zangoose,Seed Bomb
+zangoose,Shadow Ball
+zangoose,Shadow Claw
+zangoose,Slash
+zangoose,Sleep Talk
+zangoose,Snore
+zangoose,Solar Beam
+zangoose,Substitute
+zangoose,Sunny Day
+zangoose,Surf
+zangoose,Switcheroo
+zangoose,Swords Dance
+zangoose,Taunt
+zangoose,Thief
+zangoose,Throat Chop
+zangoose,Thunder
+zangoose,Thunder Punch
+zangoose,Thunder Wave
+zangoose,Thunderbolt
+zangoose,Upper Hand
+zangoose,X-Scissor
+zangoose,Zen Headbutt
 zoroark,Aerial Ace
 zoroark,Agility
 zoroark,Assurance

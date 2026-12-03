@@ -137,6 +137,7 @@ clefable,Cute Charm,normal
 clefable,Magic Guard,normal
 clefable,Unaware,normal
 clefable-mega,Magic Bounce,normal
+cobalion,Justified,normal
 cofagrigus,Mummy,normal
 conkeldurr,Guts,normal
 conkeldurr,Sheer Force,normal
@@ -148,6 +149,7 @@ crabominable,Hyper Cutter,normal
 crabominable,Iron Fist,normal
 crabominable,Anger Point,normal
 crabominable-mega,Iron Fist,normal
+cryogonal,Levitate,normal
 decidueye,Overgrow,normal
 decidueye,Long Reach,normal
 decidueye-hisui,Overgrow,normal
@@ -210,6 +212,9 @@ farigiraf,Sap Sipper,normal
 feraligatr,Torrent,normal
 feraligatr,Sheer Force,normal
 feraligatr-mega,Dragonize,normal
+flamigo,Scrappy,normal
+flamigo,Tangled Feet,normal
+flamigo,Costar,normal
 flapple,Ripen,normal
 flapple,Gluttony,normal
 flapple,Hustle,normal
@@ -220,6 +225,7 @@ floette-eternal,Symbiosis,normal
 floette-mega,Fairy Aura,normal
 florges,Flower Veil,normal
 florges,Symbiosis,normal
+flygon,Levitate,normal
 forretress,Sturdy,normal
 forretress,Overcoat,normal
 froslass,Snow Cloak,normal
@@ -285,14 +291,21 @@ gourgeist-small,Insomnia,normal
 gourgeist-super,Pickup,normal
 gourgeist-super,Frisk,normal
 gourgeist-super,Insomnia,normal
+grafaiai,Unburden,normal
+grafaiai,Poison Touch,normal
+grafaiai,Prankster,normal
 grapploct,Limber,normal
 grapploct,Technician,normal
 greninja,Torrent,normal
 greninja,Protean,normal
+greninja,Battle Bond,normal
 greninja-mega,Protean,normal
 grimmsnarl,Prankster,normal
 grimmsnarl,Frisk,normal
 grimmsnarl,Pickpocket,normal
+grumpig,Thick Fat,normal
+grumpig,Own Tempo,normal
+grumpig,Gluttony,normal
 gyarados,Intimidate,normal
 gyarados,Moxie,normal
 gyarados-mega,Mold Breaker,normal
@@ -343,6 +356,8 @@ kangaskhan,Early Bird,normal
 kangaskhan,Scrappy,normal
 kangaskhan,Inner Focus,normal
 kangaskhan-mega,Parental Bond,normal
+kecleon,Color Change,normal
+kecleon,Protean,normal
 kingambit,Defiant,normal
 kingambit,Supreme Overlord,normal
 kingambit,Pressure,normal
@@ -357,6 +372,10 @@ kommo-o,Overcoat,normal
 krookodile,Intimidate,normal
 krookodile,Moxie,normal
 krookodile,Anger Point,normal
+latias,Levitate,normal
+latias-mega,Levitate,normal
+latios,Levitate,normal
+latios-mega,Levitate,normal
 leafeon,Leaf Guard,normal
 leafeon,Chlorophyll,normal
 liepard,Limber,normal
@@ -494,6 +513,9 @@ politoed,Damp,normal
 politoed,Drizzle,normal
 polteageist,Weak Armor,normal
 polteageist,Cursed Body,normal
+porygon-z,Adaptability,normal
+porygon-z,Download,normal
+porygon-z,Analytic,normal
 primarina,Torrent,normal
 primarina,Liquid Voice,normal
 pyroar,Rivalry,normal
@@ -512,6 +534,15 @@ raichu-mega-x,Electric Surge,normal
 raichu-mega-y,No Guard,normal
 rampardos,Mold Breaker,normal
 rampardos,Sheer Force,normal
+regice,Clear Body,normal
+regice,Ice Body,normal
+regidrago,Dragon's Maw,normal
+regieleki,Transistor,normal
+regigigas,Slow Start,normal
+regirock,Clear Body,normal
+regirock,Sturdy,normal
+registeel,Clear Body,normal
+registeel,Light Metal,normal
 reuniclus,Overcoat,normal
 reuniclus,Magic Guard,normal
 reuniclus,Regenerator,normal
@@ -567,6 +598,8 @@ scrafty,Intimidate,normal
 scrafty-mega,Intimidate,normal
 serperior,Overgrow,normal
 serperior,Contrary,normal
+seviper,Shed Skin,normal
+seviper,Infiltrator,normal
 sharpedo,Rough Skin,normal
 sharpedo,Speed Boost,normal
 sharpedo-mega,Strong Jaw,normal
@@ -640,6 +673,7 @@ talonflame,Flame Body,normal
 talonflame,Gale Wings,normal
 tatsugiri,Commander,normal
 tatsugiri,Storm Drain,normal
+tatsugiri-mega,Special Order,normal
 tauros,Intimidate,normal
 tauros,Anger Point,normal
 tauros,Sheer Force,normal
@@ -652,6 +686,7 @@ tauros-paldea-blaze,Cud Chew,normal
 tauros-paldea-combat,Intimidate,normal
 tauros-paldea-combat,Anger Point,normal
 tauros-paldea-combat,Cud Chew,normal
+terrakion,Justified,normal
 thievul,Run Away,normal
 thievul,Unburden,normal
 thievul,Stakeout,normal
@@ -708,6 +743,7 @@ victreebel,Gluttony,normal
 victreebel-mega,Innards Out,normal
 vileplume,Chlorophyll,normal
 vileplume,Effect Spore,normal
+virizion,Justified,normal
 vivillon,Shield Dust,normal
 vivillon,Compound Eyes,normal
 vivillon,Friend Guard,normal
@@ -727,5 +763,7 @@ wigglytuff,Frisk,normal
 wyrdeer,Intimidate,normal
 wyrdeer,Frisk,normal
 wyrdeer,Sap Sipper,normal
+zangoose,Immunity,normal
+zangoose,Toxic Boost,normal
 zoroark,Illusion,normal
 zoroark-hisui,Illusion,normal

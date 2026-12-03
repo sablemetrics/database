@@ -79,6 +79,14 @@ ability,battle-armor,ja,カブトアーマー,硬い　甲羅に　守られて�
 ability,battle-armor,ko,전투무장,단단한 껍질에 보호받아 상대의 공격이 급소에 맞지 않는다.
 ability,battle-armor,zh-Hans,战斗盔甲,被坚硬的甲壳守护着， 不会被对手的攻击击中要害。
 ability,battle-armor,zh-Hant,戰鬥盔甲,被堅硬的甲殼守護著， 不會被對手的攻擊擊中要害。
+ability,battle-bond,de,Freundschaftsakt,"Besiegt das Pokémon ein Ziel, vertieft dies die Freundschaft zu seinem Trainer, wodurch sein Angriff und Spezial-Angriff sowie seine Initiative steigen."
+ability,battle-bond,es,Fuerte Afecto,"Al derrotar a un Pokémon, los vínculos con su Entrenador se refuerzan y aumentan su Ataque, su Ataque Especial y su Velocidad."
+ability,battle-bond,fr,Synergie,"En battant un ennemi, ce Pokémon renforce ses liens avec son Dresseur, ce qui augmente son Attaque, son Attaque Spéciale et sa Vitesse."
+ability,battle-bond,it,Morfosintonia,"Se il Pokémon causa un KO, il legame con l’Allenatore si rafforza, e l’Attacco, l’Attacco Speciale e la Velocità aumentano."
+ability,battle-bond,ja,きずなへんげ,相手を　倒すと　トレーナーとのキズナが　深まり　自分の攻撃　特攻　素早さが　上がる。
+ability,battle-bond,ko,유대변화,"상대를 쓰러뜨리면 트레이너와의 유대감이 깊어져서 자신의 공격, 특수공격, 스피드가 올라간다."
+ability,battle-bond,zh-Hans,牵绊变身,打倒对手时，与训练家的牵绊会增强， 自己的攻击、特攻、速度会提高。
+ability,battle-bond,zh-Hant,牽絆變身,打倒對手時，與訓練家的牽絆會加深， 自己的攻擊、特攻和速度會提高。
 ability,berserk,de,Wutausbruch,"Fallen die KP des Pokémon durch einen Angriff auf die Hälfte des Maximalwerts oder weniger, steigt sein Spezial-Angriff."
 ability,berserk,es,Cólera,Aumenta su Ataque Especial si sus PS se ven reducidos a la mitad debido a algún ataque.
 ability,berserk,fr,Folle Furie,Augmente l’Attaque Spéciale du Pokémon lorsque ses PV tombent à la moitié à cause d’une attaque de l’adversaire.
@@ -143,6 +151,14 @@ ability,cloud-nine,ja,ノーてんき,あらゆる　天気の　影響がなく
 ability,cloud-nine,ko,날씨부정,모든 날씨의 영향이 없어진다.
 ability,cloud-nine,zh-Hans,无关天气,任何天气的影响都会消失。
 ability,cloud-nine,zh-Hant,無關天氣,任何天氣的影響都會消失。
+ability,color-change,de,Farbwechsel,"Wird das Pokémon von einer Attacke getroffen, ändert sich sein Typ zu dem der Attacke."
+ability,color-change,es,Cambio Color,Adopta el tipo del último movimiento del que es blanco.
+ability,color-change,fr,Homochromie,"Lorsque le Pokémon est touché par une capacité, il prend le type de celle-ci."
+ability,color-change,it,Cambiacolore,Il Pokémon acquisisce il tipo della mossa subita.
+ability,color-change,ja,へんしょく,相手から　受けた　技の　タイプに自分の　タイプが　変化　する。
+ability,color-change,ko,변색,상대에게 받은 기술의 타입으로 자신의 타입이 변화한다.
+ability,color-change,zh-Hans,变色,自己的属性会变为 从对手处所受招式的属性。
+ability,color-change,zh-Hant,變色,自己的屬性會變為 擊中自己的對手招式的屬性。
 ability,commander,de,Kommandant,"Befindet sich ein Heerashai auf der Mitstreiterseite, springt das Pokémon bei Kampfantritt in dessen Maul und gibt von dort aus Befehle."
 ability,commander,es,Comandar,"Si al entrar en combate coincide con un Dondozo aliado, se cuela en el interior de su boca para tomar el control."
 ability,commander,fr,Commandant,"Si un Oyacata allié est sur le terrain quand ce Pokémon rejoint le combat, ce dernier entre dans sa bouche et devient son commandant."
@@ -183,6 +199,14 @@ ability,corrosion,ja,ふしょく,はがねタイプや　どくタイプもど�
 ability,corrosion,ko,부식,강철타입이나 독타입 포켓몬도 독 상태로 만들 수 있다.
 ability,corrosion,zh-Hans,腐蚀,可以使钢属性和毒属性的宝可梦 也陷入中毒状态。
 ability,corrosion,zh-Hant,腐蝕,就算對方是鋼屬性或毒屬性寶可夢， 也可讓對方陷入中毒狀態。
+ability,costar,de,Synchronauftritt,Das Pokémon kopiert bei Kampfantritt die Statusveränderungen eines Mitstreiters.
+ability,costar,es,Unísono,"Al entrar en combate, copia los cambios en las características de su aliado."
+ability,costar,fr,Collab,"Quand le Pokémon entre sur le terrain, il copie les changements de stats de son allié."
+ability,costar,it,Coprotagonismo,"Quando il Pokémon entra in campo, copia le modifiche alle statistiche dell’alleato."
+ability,costar,ja,きょうえん,登場　したときに味方の　能力変化を　コピーする。
+ability,costar,ko,협연,등장했을 때 같은 편의 능력 변화를 복사한다.
+ability,costar,zh-Hans,同台共演,出场时， 复制同伴的能力变化。
+ability,costar,zh-Hant,同台共演,出場時， 會複製同伴的能力變化。
 ability,cud-chew,de,Wiederkäuer,"Wenn das Pokémon eine Beere isst, stößt es diese am Ende der nächsten Runde wieder aus seinem Magen auf und verspeist sie erneut."
 ability,cud-chew,es,Rumia,"Cuando ingiere una baya, la regurgita al final del siguiente turno y se la come por segunda vez."
 ability,cud-chew,fr,Ruminant,"Quand le Pokémon mange une Baie, il la régurgite à la fin du tour suivant et la mange une nouvelle fois."
@@ -239,6 +263,14 @@ ability,disguise,ja,ばけのかわ,体を　被う　化けの皮で１回　�
 ability,disguise,ko,탈,몸을 덮는 탈로 1번 공격을 막을 수 있다.
 ability,disguise,zh-Hans,画皮,通过画皮覆盖住身体， 可以防住１次攻击。
 ability,disguise,zh-Hant,畫皮,用畫皮覆蓋住身體， 可防住１次攻擊。
+ability,download,de,Download,"Ist die Spezial-Verteidigung des Gegners niedriger als seine Verteidigung, wird der eigene Spezial-Angriff erhöht. Ist die Verteidigung niedriger, steigt der Angriff."
+ability,download,es,Descarga,Compara la Defensa y la Defensa Especial del rival para ver cuál es inferior y aumenta su propio Ataque o Ataque Especial según sea lo más eficaz.
+ability,download,fr,Télécharge,"Le Pokémon compare la Défense et la Défense Spéciale\nde l’adversaire et, en fonction de la stat la plus basse,\nil augmente sa propre Attaque ou Attaque Spéciale."
+ability,download,it,Download,"Il Pokémon analizza Difesa e Difesa Speciale degli avversari e, a seconda di qual è più bassa, aumenta il proprio Attacco o Attacco Speciale."
+ability,download,ja,ダウンロード,相手の　防御と　特防を　くらべて低い　ほうの　能力に　あわせて自分の　攻撃か　特攻を　上げる。
+ability,download,ko,다운로드,상대의 방어와 특수방어를 비교해서 낮은 쪽 능력에 맞춰서 자신의 공격이나 특수공격을 올린다.
+ability,download,zh-Hans,下载,比较对手的防御和特防， 根据较低的那项能力 相应地提高自己的攻击或特攻。
+ability,download,zh-Hant,下載,比較對手的防禦和特防， 根據較低的那項能力 相應地提高自己的攻擊或特攻。
 ability,dragonize,de,Drachenschicht,
 ability,dragonize,es,Piel Dragontina,
 ability,dragonize,fr,Peau Draconique,
@@ -247,6 +279,14 @@ ability,dragonize,ja,ドラゴンスキン,ノーマルタイプの技がドラ�
 ability,dragonize,ko,드래곤스킨,
 ability,dragonize,zh-Hans,龙皮肤,
 ability,dragonize,zh-Hant,龍皮膚,
+ability,dragons-maw,de,Drachenkiefer,Die Stärke von Drachen-Attacken des Pokémon steigt.
+ability,dragons-maw,es,Mandíbula Dragón,Potencia los movimientos de tipo Dragón.
+ability,dragons-maw,fr,Dent de Dragon,Augmente la puissance des capacités de type Dragon.
+ability,dragons-maw,it,Dragomascelle,Potenzia le mosse di tipo Drago.
+ability,dragons-maw,ja,りゅうのあぎと,ドラゴンタイプの　技の威力が　上がる。
+ability,dragons-maw,ko,용의턱,드래곤타입 기술의 위력이 올라간다.
+ability,dragons-maw,zh-Hans,龙颚,龙属性的招式威力会提高。
+ability,dragons-maw,zh-Hant,龍顎,龍屬性的招式威力會提高。
 ability,drizzle,de,Niesel,Das Pokémon erzeugt bei Kampfantritt Regen.
 ability,drizzle,es,Llovizna,Hace que llueva al entrar en combate.
 ability,drizzle,fr,Crachin,Le Pokémon invoque la pluie quand il entre au combat.
@@ -1073,7 +1113,7 @@ ability,purifying-salt,zh-Hans,洁净之盐,因洁净的盐而不会陷入异常
 ability,purifying-salt,zh-Hant,潔淨之鹽,因潔淨的鹽而不會陷入異常狀態。 能夠讓幽靈屬性招式的傷害減半。
 ability,queenly-majesty,de,Majestät,"Das Pokémon schüchtert Gegner ein und hindert sie so daran, Erstschlag-Attacken gegen die Mitstreiterseite einzusetzen."
 ability,queenly-majesty,es,Regia Presencia,Intimida al rival y le impide usar movimientos con prioridad contra él y sus aliados.
-ability,queenly-majesty,fr,Prestance Royale,"L’adversaire est impressionné par la majesté du Pokémon, ce qui l’empêche de viser ce dernier et ses alliés avec une capacité prioritaire."
+ability,queenly-majesty,fr,Prestance Royale,"L’adversaire est impressionné par la majesté\ndu Pokémon, ce qui l’empêche de viser ce dernier\net ses alliés avec une capacité prioritaire."
 ability,queenly-majesty,it,Regalità,L’aura di regalità del Pokémon impedisce agli avversari di usare mosse che hanno priorità alta contro di lui o i suoi alleati.
 ability,queenly-majesty,ja,じょおうのいげん,相手に　威圧感を　あたえこちらに　むかって　先制技を出せない　ようにする。
 ability,queenly-majesty,ko,여왕의위엄,상대에게 위압감을 줘서 이쪽을 향한 선제 기술을 사용할 수 없게 한다.
@@ -1311,6 +1351,14 @@ ability,skill-link,ja,スキルリンク,連続技を　使うと　いつも最
 ability,skill-link,ko,스킬링크,연속 기술을 사용하면 항상 최고 횟수로 사용할 수 있다.
 ability,skill-link,zh-Hans,连续攻击,如果使用连续招式， 总是能使出最高次数。
 ability,skill-link,zh-Hant,連續攻擊,使用連續招式時， 每回都能以最多次數進行攻擊。
+ability,slow-start,de,Saumselig,Der Angriff und die Initiative des Pokémon werden fünf Runden lang halbiert.
+ability,slow-start,es,Inicio Lento,Reduce a la mitad su Ataque y su Velocidad durante cinco turnos.
+ability,slow-start,fr,Début Calme,Divise la Vitesse et l’Attaque du Pokémon par deux pendant les cinq premiers tours du combat.
+ability,slow-start,it,Lentoinizio,Dimezza per cinque turni l’Attacco e la Velocità.
+ability,slow-start,ja,スロースタート,５ターンの　あいだ攻撃と　素早さが半分に　なる。
+ability,slow-start,ko,슬로스타트,5턴 동안 공격과 스피드가 절반이 된다.
+ability,slow-start,zh-Hans,慢启动,在５回合内， 攻击和速度减半。
+ability,slow-start,zh-Hant,慢啟動,在５回合內， 攻擊和速度會減半。
 ability,slush-rush,de,Schneescharrer,Bei Schnee steigt die Initiative des Pokémon.
 ability,slush-rush,es,Quitanieves,Aumenta su Velocidad cuando nieva.
 ability,slush-rush,fr,Chasse-Neige,Augmente la Vitesse du Pokémon quand il neige.
@@ -1623,6 +1671,14 @@ ability,tough-claws,ja,かたいツメ,相手に　接触する　技の威力�
 ability,tough-claws,ko,단단한발톱,상대에게 접촉하는 기술의 위력이 올라간다.
 ability,tough-claws,zh-Hans,硬爪,接触到对手的招式 威力会提高。
 ability,tough-claws,zh-Hant,硬爪,接觸到對手的招式 威力會提高。
+ability,toxic-boost,de,Giftwahn,"Die Stärke seiner physischen Attacken steigt, wenn das Pokémon vergiftet wurde."
+ability,toxic-boost,es,Ímpetu Tóxico,Aumenta la potencia de sus ataques físicos cuando está envenenado.
+ability,toxic-boost,fr,Rage Poison,Augmente la puissance des capacités physiques quand le Pokémon est empoisonné.
+ability,toxic-boost,it,Velenimpeto,"Se il Pokémon è avvelenato, la potenza delle sue mosse fisiche aumenta."
+ability,toxic-boost,ja,どくぼうそう,どく状態に　なったとき物理技の　威力が　上がる。
+ability,toxic-boost,ko,독폭주,독 상태가 되었을 때 물리 기술의 위력이 올라간다.
+ability,toxic-boost,zh-Hans,中毒激升,变为中毒状态时， 物理招式的威力会提高。
+ability,toxic-boost,zh-Hant,中毒激升,陷入中毒狀態時， 物理招式的威力會提高。
 ability,toxic-debris,de,Giftbelag,"Erleidet das Pokémon Schaden durch eine physische Attacke, verstreut es giftige Stacheln auf der gegnerischen Seite."
 ability,toxic-debris,es,Capa Tóxica,"Al recibir daño de un ataque físico, lanza una trampa de púas tóxicas a los pies del rival."
 ability,toxic-debris,fr,Dépôt Toxique,"Quand le Pokémon est touché par une capacité physique, il répand des pics toxiques dans le camp adverse."
@@ -1639,6 +1695,14 @@ ability,trace,ja,トレース,登場　したとき相手の　特性を　ト�
 ability,trace,ko,트레이스,등장했을 때 상대의 특성을 트레이스해서 같은 특성이 된다.
 ability,trace,zh-Hans,复制,出场时，复制对手的特性， 变为与之相同的特性。
 ability,trace,zh-Hant,複製,出場時，複製對手的特性， 變為與之相同的特性。
+ability,transistor,de,Transistor,Die Stärke von Elektro-Attacken des Pokémon steigt.
+ability,transistor,es,Transistor,Potencia los movimientos de tipo Eléctrico.
+ability,transistor,fr,Transistor,Augmente la puissance des capacités de type Électrik.
+ability,transistor,it,Transistor,Potenzia le mosse di tipo Elettro.
+ability,transistor,ja,トランジスタ,でんきタイプの　技の威力が　上がる。
+ability,transistor,ko,트랜지스터,전기타입 기술의 위력이 올라간다.
+ability,transistor,zh-Hans,电晶体,电属性的招式威力会提高。
+ability,transistor,zh-Hant,電晶體,電屬性的招式威力會提高。
 ability,unaware,de,Unkenntnis,Das Pokémon ignoriert beim Angriff sämtliche Statusveränderungen des Zieles.
 ability,unaware,es,Ignorante,Pasa por alto los cambios en las características de un Pokémon al atacarlo o recibir daño.
 ability,unaware,fr,Inconscient,"Le Pokémon ignore les changements de stats des autres Pokémon, qu’il attaque ou soit attaqué."
@@ -1775,6 +1839,14 @@ item,absolite-z,ja,アブソルナイトZ,アブソルに持たせておくと�
 item,absolite-z,ko,앱솔나이트Z,앱솔에게 지니게 하면 배틀할 때 메가진화할 수 있는 신비한 메가스톤의 일종.
 item,absolite-z,zh-Hans,阿勃梭鲁进化石Ｚ,让阿勃梭鲁携带后，在战斗时就能进行超级进化的一种神奇超级石。
 item,absolite-z,zh-Hant,阿勃梭魯進化石Ｚ,讓阿勃梭魯攜帶後，在戰鬥時就能進行超級進化的一種神奇超級石。
+item,adrenaline-orb,de,Zitter-Orb,"Als getragenes Item erhöht er bei Pokémon, die unter dem Einfluss von Bedroher stehen, die Initiative."
+item,adrenaline-orb,es,Nerviosfera,Aumenta la Velocidad del portador si se siente intimidado.
+item,adrenaline-orb,fr,Orbe Frousse,"Objet à tenir. Si le porteur est touché par le talent Intimidation, sa Vitesse augmente."
+item,adrenaline-orb,it,Fifasfera,"Data a un Pokémon, aumenta la Velocità se subisce Prepotenza."
+item,adrenaline-orb,ja,ビビリだま,ポケモンに　持たせるといかくを　受けた時すばやさが　上がる。
+item,adrenaline-orb,ko,주눅구슬,포켓몬에게 지니게 하면 위협을 받았을 때 스피드가 올라간다.
+item,adrenaline-orb,zh-Hans,胆怯球,让宝可梦携带后，在受到威吓时速度会提高。
+item,adrenaline-orb,zh-Hant,膽怯球,讓寶可夢攜帶後，受到威嚇時速度就會提高。
 item,aerodactylite,de,Aerodactylonit,"Einer der mysteriösen Mega-Steine. Wird er von einem Aerodactyl getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
 item,aerodactylite,es,Aerodactylita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Aerodactyl en combate.
 item,aerodactylite,fr,Ptéraïte,"Une variété de Méga-Gemme. Tenue par un Ptéra, elle lui permet de méga-évoluer durant un combat."
@@ -1831,6 +1903,14 @@ item,aspear-berry,ja,ナナシのみ,ポケモンに持たせるとこおりを�
 item,aspear-berry,ko,배리열매,포켓몬에게 지니게 하면 얼음을 회복한다.
 item,aspear-berry,zh-Hans,利木果,让宝可梦携带后，可以治愈冰冻。
 item,aspear-berry,zh-Hant,利木果,讓寶可夢攜帶後，可以治癒冰凍。
+item,assault-vest,de,Offensivweste,"Trägt ein Pokémon diese Weste, erhöht sich seine Spezial-Verteidigung, aber es kann keine Status-Attacken mehr einsetzen."
+item,assault-vest,es,Chaleco Asalto,"Chaleco que aumenta la Defensa Especial del Pokémon que lo lleva, pero le impide usar movimientos de estado."
+item,assault-vest,fr,Veste de Combat,"Objet à tenir. Une veste augmentant la Défense Spéciale, mais empêchant d’utiliser des capacités de statut."
+item,assault-vest,it,Corpetto assalto,Strumento da dare a un Pokémon. Questo corpetto aumenta la Difesa Speciale ma impedisce l’uso di mosse di stato.
+item,assault-vest,ja,とつげきチョッキ,攻撃的になるチョッキ。持たせると特防があがるが変化技をだせなくなる。
+item,assault-vest,ko,돌격조끼,공격적으로 변하는 조끼. 지니게 하면 특수방어가 올라가지만 변화 기술을 쓸 수 없게 된다.
+item,assault-vest,zh-Hans,突击背心,会变得富有攻击性的背心。虽然携带后特防会提高，但会无法使出变化招式。
+item,assault-vest,zh-Hant,突擊背心,會變得富有攻擊性的背心。雖然攜帶後特防會提高，但會無法使出變化招式。
 item,audinite,de,Ohrdochnit,"Einer der mysteriösen Mega-Steine. Wird er von einem Ohrdoch getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
 item,audinite,es,Audinita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Audino en combate.
 item,audinite,fr,Nanméouïte,"Une variété de Méga-Gemme. Tenue par un Nanméouïe, elle lui permet de méga-évoluer durant un combat."
@@ -2023,6 +2103,14 @@ item,chimechite,ja,チリーンナイト,チリーンに持たせておくと戦
 item,chimechite,ko,치렁나이트,치렁에게 지니게 하면 배틀할 때 메가진화할 수 있는 신비한 메가스톤의 일종.
 item,chimechite,zh-Hans,风铃铃进化石,让风铃铃携带后，在战斗时就能进行超级进化的一种神奇超级石。
 item,chimechite,zh-Hant,風鈴鈴進化石,讓風鈴鈴攜帶後，在戰鬥時就能進行超級進化的一種神奇超級石。
+item,choice-band,de,Wahlband,"Ein Item zum Tragen. Erhöht den Angriff, aber nur eine Attacke ist einsetzbar."
+item,choice-band,es,Cinta Elección,"Una cinta muy particular que aumenta el Ataque, pero solo permite usar un movimiento. Debe llevarla un Pokémon."
+item,choice-band,fr,Bandeau Choix,"Objet à tenir. Ce bandeau augmente l’Attaque, mais ne permet d’utiliser qu’une seule capacité."
+item,choice-band,it,Bendascelta,"Strumento da dare a un Pokémon. Questa benda aumenta l’Attacco, ma permette l’uso di una sola mossa."
+item,choice-band,ja,こだわりハチマキ,ちょっと　こだわった　ハチマキ。持たせると　攻撃は　あがるが同じ技しか　だせなくなる。
+item,choice-band,ko,구애머리띠,기술을 구애받는 머리띠. 지니게 하면 공격은 올라가지만 똑같은 기술밖에 쓰지 못한다.
+item,choice-band,zh-Hans,讲究头带,有点讲究的头带。虽然携带后攻击会提高，但只能使出相同的招式。
+item,choice-band,zh-Hant,講究頭帶,有點講究的頭帶。雖然攜帶後攻擊會提高，但只能使出相同的招式。
 item,choice-scarf,de,Wahlschal,"Ein Item zum Tragen. Dieser Schal erhöht die Initiative, aber nur eine Attacke ist einsetzbar."
 item,choice-scarf,es,Pañuelo Elección,"Un pañuelo muy particular que aumenta la Velocidad, pero solo permite usar un movimiento. Debe llevarlo un Pokémon."
 item,choice-scarf,fr,Mouchoir Choix,"Objet à tenir. Augmente la Vitesse, mais ne permet d’utiliser qu’une seule capacité."
@@ -2031,6 +2119,14 @@ item,choice-scarf,ja,こだわりスカーフ,ちょっと　こだわった　�
 item,choice-scarf,ko,구애스카프,기술을 구애받는 스카프. 지니게 하면 스피드는 올라가지만 같은 기술밖에 쓸 수 없다.
 item,choice-scarf,zh-Hans,讲究围巾,有点讲究的围巾。虽然携带后速度会提高，但只能使出相同的招式。
 item,choice-scarf,zh-Hant,講究圍巾,有點講究的圍巾。雖然攜帶後速度會提高，但只能使出相同的招式。
+item,choice-specs,de,Wahlbrille,"Ein Item zum Tragen. Diese Brille erhöht den Spezial-Angriff, aber nur eine Attacke ist einsetzbar."
+item,choice-specs,es,Gafas Elección,"Unas gafas muy particulares que aumentan el Ataque Especial, pero solo permiten usar un movimiento. Debe llevarlas un Pokémon."
+item,choice-specs,fr,Lunettes Choix,"Objet à tenir. Augmente l’Attaque Spéciale, mais ne permet d’utiliser qu’une seule capacité."
+item,choice-specs,it,Lentiscelta,"Strumento da dare a un Pokémon. Questi occhiali aumentano l’Attacco Speciale, ma permettono l’uso di una sola mossa."
+item,choice-specs,ja,こだわりメガネ,ちょっと　こだわった　メガネ。持たせると　特攻は　あがるが同じ技しか　だせなくなる。
+item,choice-specs,ko,구애안경,기술을 구애받는 안경. 지니게 하면 특수공격이 올라가지만 같은 기술밖에 쓸 수 없다.
+item,choice-specs,zh-Hans,讲究眼镜,有点讲究的眼镜。虽然携带后特攻会提高，但只能使出相同的招式。
+item,choice-specs,zh-Hant,講究眼鏡,有點講究的眼鏡。雖然攜帶後特攻會提高，但只能使出相同的招式。
 item,chople-berry,de,Rospelbeere,"Als getragenes Item schwächt diese Beere eine sehr effektive Kampf-Attacke, von der das Pokémon getroffen wird."
 item,chople-berry,es,Baya Pomaro,"Si la lleva un Pokémon, debilita un ataque supereficaz de tipo Lucha que reciba."
 item,chople-berry,fr,Baie Pomroz,"Tenue, cette Baie réduit les dégâts subis lorsque le Pokémon est touché par une capacité super efficace de type Combat."
@@ -2191,6 +2287,14 @@ item,feraligite,ja,オーダイルナイト,オーダイルに持たせておく
 item,feraligite,ko,장크로다일나이트,장크로다일에게 지니게 하면 배틀할 때 메가진화할 수 있는 신비한 메가스톤의 일종.
 item,feraligite,zh-Hans,大力鳄进化石,让大力鳄携带后，在战斗时就能进行超级进化的一种神奇超级石。
 item,feraligite,zh-Hant,大力鱷進化石,讓大力鱷攜帶後，在戰鬥時就能進行超級進化的一種神奇超級石。
+item,flame-orb,de,Heiß-Orb,Ein Item zum Tragen. Dieser bizarre Orb fügt seinem Träger im Kampf Verbrennungen zu.
+item,flame-orb,es,Llamasfera,Extraña esfera que causa quemaduras al Pokémon que la lleva en combate.
+item,flame-orb,fr,Orbe Flamme,Objet à tenir. Un orbe bizarre qui brûle son porteur durant le combat.
+item,flame-orb,it,Fiammosfera,Strumento da dare a un Pokémon. Sfera bizzarra che procura una scottatura a chi l’ha con sé in una lotta.
+item,flame-orb,ja,かえんだま,触ると　熱をだす　不思議な玉。持たせると　戦闘中にやけどの状態に　なる。
+item,flame-orb,ko,화염구슬,만지면 열을 내는 이상한 구슬. 지니게 하면 배틀 중에 화상 상태가 된다.
+item,flame-orb,zh-Hans,火焰宝珠,触碰后会放出热量的神奇宝珠。携带后，在战斗时会变成灼伤状态。
+item,flame-orb,zh-Hant,火焰寶珠,觸碰後會放出熱量的神奇寶珠。攜帶後，在戰鬥時會變成灼傷狀態。
 item,floettite,de,Floetteonit,"Einer der mysteriösen Mega-Steine. Wird er von einem besonderen Floette getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
 item,floettite,es,Floettita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Floette en combate.
 item,floettite,fr,Floettite,"Une variété de Méga-Gemme. Tenue par un Floette particulier, elle lui permet de méga-évoluer durant un combat."
@@ -2591,6 +2695,14 @@ item,miracle-seed,ja,きせきのタネ,生命が宿るタネ。　持たせる�
 item,miracle-seed,ko,기적의씨,생명이 깃든 씨앗. 지니게 하면 풀타입 기술의 위력이 올라간다.
 item,miracle-seed,zh-Hans,奇迹种子,孕育生命的种子。携带后，草属性的招式威力就会提高。
 item,miracle-seed,zh-Hant,奇跡種子,蘊藏生命的種子。攜帶後，草屬性的招式威力就會提高。
+item,mirror-herb,de,Kopierkraut,"Ein Item zum Tragen. Es ermöglicht dem Träger einmalig, die Statuswerterhöhungen eines Gegners zu kopieren."
+item,mirror-herb,es,Hierba Copia,"Si el rival aumenta sus características, permite al Pokémon que la lleva imitarlo y aumentar las suyas también, pero solo una vez."
+item,mirror-herb,fr,Feuille Copieuse,"Objet à tenir. Lorsqu’un adversaire bénéficie d’une augmentation de stats, permet une fois seulement au porteur d’en bénéficier également."
+item,mirror-herb,it,Foglia carbone,Strumento monouso da dare a un Pokémon. Permette di fare propri gli aumenti di statistiche di un Pokémon avversario.
+item,mirror-herb,ja,ものまねハーブ,持たせたポケモンは　１度だけ相手の　能力が　あがったときまねして　同じように　能力を　あげる。
+item,mirror-herb,ko,흉내허브,지니게 한 포켓몬은 한 번에 한해 상대의 능력이 올랐을 때 흉내 내어 똑같이 능력을 올린다.
+item,mirror-herb,zh-Hans,模仿香草,携带它的宝可梦仅有１次机会可以在对手提高能力时，对其进行模仿并提高同样的能力。
+item,mirror-herb,zh-Hant,模仿香草,攜帶它的寶可夢將有１次機會，在對手的能力提高時自己也跟著提高能力。
 item,misty-seed,de,Nebel-Samen,"Gibst du den Samen einem Pokémon zum Tragen, setzt es ihn ein, wenn ein Nebelfeld aktiv ist, und erhöht dadurch seine Spezial-Verteidigung."
 item,misty-seed,es,Semilla Bruma,"Si la lleva un Pokémon, la usa y aumenta su Defensa Especial cuando el terreno está cubierto por un campo de niebla."
 item,misty-seed,fr,Graine Brume,"Objet à tenir. Lorsqu’un champ brumeux est actif, la graine est consommée pour augmenter la Défense Spéciale du porteur."
@@ -2991,6 +3103,14 @@ item,terrain-extender,ja,グランドコート,持たせたポケモンが　技
 item,terrain-extender,ko,그라운드코트,지니게 한 포켓몬이 기술이나 특성으로 필드를 사용했을 때 여느 때보다 긴 시간 동안 지속된다.
 item,terrain-extender,zh-Hans,大地膜,当携带它的宝可梦利用招式或特性展开场地时，场地的持续时间会比平时更长。
 item,terrain-extender,zh-Hant,大地膜,當攜帶它的寶可夢透過招式或特性展開場地時，場地的持續時間會比平時更長。
+item,toxic-orb,de,Toxik-Orb,Ein Item zum Tragen. Dieser bizarre Orb vergiftet seinen Träger im Kampf schwer.
+item,toxic-orb,es,Toxisfera,Extraña esfera que envenena gravemente al Pokémon que la lleva en combate.
+item,toxic-orb,fr,Orbe Toxique,Objet à tenir. Un orbe bizarre qui empoisonne gravement son porteur durant le combat.
+item,toxic-orb,it,Tossicsfera,Strumento da dare a un Pokémon. Sfera bizzarra che iperavvelena chi l’ha con sé in una lotta.
+item,toxic-orb,ja,どくどくだま,触ると　毒をだす　不思議な玉。持たせると　戦闘中に猛毒の状態に　なる。
+item,toxic-orb,ko,맹독구슬,만지면 독을 발산하는 이상한 구슬. 지니게 하면 배틀 중에 맹독 상태가 된다.
+item,toxic-orb,zh-Hans,剧毒宝珠,触碰后会放出毒的神奇宝珠。携带后，在战斗时会变成剧毒状态。
+item,toxic-orb,zh-Hant,劇毒寶珠,觸碰後會放出毒的神奇寶珠。攜帶後，在戰鬥時會變成劇毒狀態。
 item,twisted-spoon,de,Krummlöffel,"Ein Item zum Tragen. Ein Löffel voller telekinetischer Energie, der Attacken vom Typ Psycho verstärkt."
 item,twisted-spoon,es,Cuchara Torcida,Cuchara imbuida de energía telequinética que potencia los movimientos de tipo Psíquico. Debe llevarla un Pokémon.
 item,twisted-spoon,fr,Cuillère Tordue,Objet à tenir. Une cuillère contenant un pouvoir télékinétique qui augmente la puissance des capacités de type Psy.
@@ -3031,6 +3151,14 @@ item,wacan-berry,ja,ソクノのみ,ポケモンに持たせると効果バツ�
 item,wacan-berry,ko,초나열매,포켓몬에게 지니게 하면 효과가 굉장한 전기 기술로 공격받았을 때 위력이 약해진다.
 item,wacan-berry,zh-Hans,烛木果,让宝可梦携带后，在受到效果绝佳的电属性招式攻击时，能令其威力减弱。
 item,wacan-berry,zh-Hant,燭木果,讓寶可夢攜帶後，在受到效果絕佳的電屬性招式攻擊時，能使其威力減弱。
+item,weakness-policy,de,Schwächenschutz,"Erhöht für einige Zeit den Angriff und den Spezial-Angriff des Trägers, wenn er von einer sehr effektiven Attacke getroffen wird."
+item,weakness-policy,es,Seguro Debilidad,"Cuando el Pokémon que lo lleva recibe un ataque frente al cual es débil, aumenta su Ataque y su Ataque Especial durante un tiempo."
+item,weakness-policy,fr,Vulné-Assurance,Objet à tenir. Augmente l’Attaque et l’Attaque Spéciale du Pokémon pendant un certain temps lorsqu’il est touché par une capacité d’un type auquel il est vulnérable.
+item,weakness-policy,it,Vulneropolizza,"Se il Pokémon viene colpito da un attacco contro cui è debole, l’Attacco e l’Attacco Speciale aumentano per un certo tempo."
+item,weakness-policy,ja,じゃくてんほけん,弱点をつかれたときしばらくのあいだ自分の攻撃と特攻が上がる。
+item,weakness-policy,ko,약점보험,약점을 공격당했을 때 한동안 자신의 공격과 특수공격이 올라간다.
+item,weakness-policy,zh-Hans,弱点保险,被针对弱点时，在一段时间内提高自己的攻击和特攻。
+item,weakness-policy,zh-Hant,弱點保險,被攻擊到弱點時，在一段時間內自己的攻擊和特攻會提高。
 item,white-herb,de,Schlohkraut,Ein Item zum Tragen. Es hebt einmalig jede negative Statusveränderung auf.
 item,white-herb,es,Hierba Blanca,Restaura cualquier característica reducida en combate. Es de un solo uso y debe llevarla un Pokémon.
 item,white-herb,fr,Herbe Blanche,Objet à tenir. Restaure les stats qui ont subi une baisse. Ne peut être utilisé qu’une fois.
@@ -3695,6 +3823,22 @@ move,confuse-ray,ja,あやしいひかり,怪しい光を相手にみせてま�
 move,confuse-ray,ko,이상한빛,이상한 빛을 상대에게 비춰 당황하게 한다. 상대를 혼란시킨다.
 move,confuse-ray,zh-Hans,奇异之光,显示奇怪的光， 扰乱对手。 使对手混乱。
 move,confuse-ray,zh-Hant,奇異之光,讓對手看奇怪的光線 擾亂對手。 使對手混亂。
+move,conversion,de,Umwandlung,Der Anwender wandelt seinen Typ in den Typ seiner ersten Attacke um.
+move,conversion,es,Conversión,Cambia el tipo del usuario por el del primer movimiento en su lista.
+move,conversion,fr,Conversion,Le lanceur change de type pour prendre celui de la première capacité de la liste de ses capacités apprises.
+move,conversion,it,Conversione,Il tipo del Pokémon muta in quello della prima mossa nella lista delle sue mosse.
+move,conversion,ja,テクスチャー,自分のタイプをおぼえている技で一番上の技と同じタイプにする。
+move,conversion,ko,텍스처,자신의 타입을 배운 기술 중 가장 위에 있는 기술과 같은 타입으로 바꾼다.
+move,conversion,zh-Hans,纹理,将自己的属性转换成 和已学会的招式中 第一个招式相同的属性。
+move,conversion,zh-Hant,紋理,將自己的屬性轉換成 與已學會的招式中 第１個招式相同的屬性。
+move,conversion-2,de,Umwandlung2,"Der Anwender ändert seinen Typ, sodass er gegen die zuletzt ausgeführte Attacke des Zieles resistent wird."
+move,conversion-2,es,Conversión 2,El usuario cambia de tipo para hacerse resistente al tipo del último movimiento usado por el objetivo.
+move,conversion-2,fr,Conversion 2,Le lanceur change de type pour être résistant à celui de la dernière capacité lancée par sa cible.
+move,conversion-2,it,Conversione2,Il Pokémon cambia tipo per rendersi resistente al tipo dell’ultima mossa usata dal bersaglio.
+move,conversion-2,ja,テクスチャー２,相手が最後に使った技に抵抗できるように自分のタイプを変化させる。
+move,conversion-2,ko,텍스처2,상대가 마지막으로 쓴 기술에 저항할 수 있도록 자신의 타입을 변화시킨다.
+move,conversion-2,zh-Hans,纹理２,为了可以抵抗对手 最后使用的招式， 从而使自己的属性发生变化。
+move,conversion-2,zh-Hant,紋理２,改變屬性， 讓自己能夠抵抗對手 最近一次使出的招式。
 move,copycat,de,Imitator,"Anwender imitiert die gerade verwendete Attacke. Dies schlägt fehl, falls zuvor keine Attacke verwendet wurde."
 move,copycat,es,Copión,Imita el movimiento usado justo antes. El movimiento falla si no se ha usado aún ninguno.
 move,copycat,fr,Photocopie,Le lanceur imite la dernière capacité employée. Échoue si aucune capacité n’a été utilisée.
@@ -3799,6 +3943,14 @@ move,crush-claw,ja,ブレイククロー,硬く　鋭い　ツメで切り裂い
 move,crush-claw,ko,브레이크클로,단단하고 날카로운 손톱으로 베어 갈라서 공격한다. 상대의 방어를 떨어뜨릴 때가 있다.
 move,crush-claw,zh-Hans,撕裂爪,用坚硬的锐爪 劈开对手进行攻击。 有时会降低对手的防御。
 move,crush-claw,zh-Hant,撕裂爪,用堅硬的銳爪 撕裂對手進行攻擊。 有時會降低對手的防禦。
+move,crush-grip,de,Quetschgriff,"Ziel wird mit großer Kraft getroffen. Je höher die KP des Zieles, desto stärker die Attacke."
+move,crush-grip,es,Agarrón,"Estruja al objetivo con gran fuerza. Cuantos más PS le queden al objetivo, mayor potencia tendrá el movimiento."
+move,crush-grip,fr,Presse,"Une force oppressante écrase la cible. Plus il lui reste de PV, plus la puissance de la capacité augmente."
+move,crush-grip,it,Sbriciolmano,"Il Pokémon stringe il bersaglio con grande forza. Più PS rimangono al bersaglio, maggiore è la potenza della mossa."
+move,crush-grip,ja,にぎりつぶす,すさまじい　力で　相手を　にぎりつぶす。相手の　ＨＰが　残っているほど威力が　あがる。
+move,crush-grip,ko,묵사발,굉장한 힘으로 상대를 묵사발로 만든다. 상대의 HP가 남아 있을수록 위력이 올라간다.
+move,crush-grip,zh-Hans,捏碎,用骇人的力量捏碎对手。 对手剩余的ＨＰ越多， 威力越大。
+move,crush-grip,zh-Hant,捏碎,用驚人的力量捏碎對手。 對手現有的ＨＰ越多， 招式的威力越大。
 move,curse,de,Fluch,"Der Anwender bewegt sich für kurze Zeit langsamer, dafür steigen sein Angriff und seine Verteidigung. Der Effekt ist anders, wenn der Anwender vom Typ Geist ist."
 move,curse,es,Maldición,"Durante un breve período de tiempo, aumenta el Ataque y la Defensa del usuario pero lo vuelve más lento. Tiene efectos distintos si el usuario es de tipo Fantasma."
 move,curse,fr,Malédiction,"L’Attaque et la Défense du lanceur augmentent, mais sa vitesse de déplacement baisse pendant un court instant. L’effet change si le lanceur est de type Spectre."
@@ -3903,6 +4055,14 @@ move,dive,ja,ダイビング,１ターン目で　潜り　２ターン目に浮
 move,dive,ko,다이빙,1턴째에 잠수했다가 2턴째에 떠올라 공격한다.
 move,dive,zh-Hans,潜水,第１回合潜入水中， 第２回合浮上来进行攻击。
 move,dive,zh-Hant,潛水,使用後的第１回合潛入水中， 並於第２回合浮上來進行攻擊。
+move,doodle,de,Abpausen,Der Anwender kopiert die wahre Essenz des Zieles. Dadurch erhalten alle Pokémon auf der Mitstreiterseite die Fähigkeit des Zieles.
+move,doodle,es,Decalcomanía,Calca la esencia misma del objetivo para atribuir su habilidad a sí mismo y a sus aliados.
+move,doodle,fr,Décalquage,Le lanceur capture l’essence de la cible et la décalque. Le talent du lanceur et de ses alliés devient alors identique à celui de la cible.
+move,doodle,it,Ricalco,"Il Pokémon cattura l’essenza del bersaglio con un ricalco, copiandone l’abilità e applicandola a se stesso e ai suoi alleati."
+move,doodle,ja,うつしえ,相手の本質を　とらえて　うつしだし自分と　味方を　相手と同じ　特性に　変化させる。
+move,doodle,ko,배껴그리기,상대의 본질을 꿰뚫어 보고 베껴서 자신과 같은 편을 상대와 같은 특성으로 바꾼다.
+move,doodle,zh-Hans,描绘,把握并映射出对手的本质， 让自己和同伴宝可梦的特性 变得和对手相同。
+move,doodle,zh-Hant,描繪,掌握對手的本質，予以描繪， 使自己和同伴的特性 變得和對手相同。
 move,double-edge,de,Risikotackle,"Der Anwender greift an, indem er unter Einsatz seines Lebens auf das Ziel zustürmt. Dabei erleidet er selbst Schaden."
 move,double-edge,es,Doble Filo,Ataque arriesgado que también hiere al usuario.
 move,double-edge,fr,Damoclès,Une charge dangereuse et imprudente. Blesse aussi le lanceur.
@@ -3975,6 +4135,14 @@ move,dragon-darts,ja,ドラゴンアロー,ドラメシヤで　２回　攻撃�
 move,dragon-darts,ko,드래곤애로,드라꼰으로 2번 공격한다. 상대가 2마리일 때는 각각 1번씩 공격한다.
 move,dragon-darts,zh-Hans,龙箭,让多龙梅西亚进行２次攻击。 如果对手有２只宝可梦， 则对它们各进行１次攻击。
 move,dragon-darts,zh-Hant,龍箭,讓多龍梅西亞進行２次攻擊。 當對手場上有２隻寶可夢時， 則向牠們各進行１次攻擊。
+move,dragon-energy,de,Drachenkräfte,"Der Anwender wandelt seine Lebenskraft in Energie um und greift gegnerische Pokémon an. Je höher seine KP sind, desto mehr Schaden wird angerichtet."
+move,dragon-energy,es,Dracoenergía,"El usuario convierte su fuerza vital en una energía con la que ataca al objetivo. Cuantos menos PS tenga el usuario, menor será la potencia del movimiento."
+move,dragon-energy,fr,Draco-Énergie,"Le lanceur utilise son énergie vitale pour attaquer la cible. Moins il a de PV, moins l’attaque est puissante."
+move,dragon-energy,it,Dragoenergia,"Il Pokémon attacca il bersaglio convertendo la propria forza vitale in energia. Più i suoi PS sono bassi, più la potenza della mossa diminuisce."
+move,dragon-energy,ja,ドラゴンエナジー,生命力を　パワーに　変え　相手を攻撃する。　自分の　ＨＰが　少ないほど技の　威力は　さがる。
+move,dragon-energy,ko,드래곤에너지,생명력을 파워로 바꿔서 상대를 공격한다. 자신의 HP가 적을수록 기술의 위력이 떨어진다.
+move,dragon-energy,zh-Hans,巨龙威能,把生命力转换为力量攻击对手。 自己的ＨＰ越少，招式的威力越小。
+move,dragon-energy,zh-Hant,巨龍威能,將生命力化為力量攻擊對手。 自己的ＨＰ越少，招式的威力越小。
 move,dragon-pulse,de,Drachenpuls,"Der Anwender greift an, indem er aus seinem offenen Maul eine Schockwelle auf das Ziel feuert."
 move,dragon-pulse,es,Pulso Dragón,Abre mucho la boca y libera una onda de choque con la que ataca al objetivo.
 move,dragon-pulse,fr,Draco-Choc,Le lanceur ouvre la bouche pour projeter une aura qui frappe la cible.
@@ -5159,6 +5327,14 @@ move,lunge,ja,とびかかる,全力で相手に飛びかかって攻撃。少�
 move,lunge,ko,덤벼들기,전력으로 상대에게 덤벼들며 공격한다. 잠시 동안 상대의 공격을 떨어뜨린다.
 move,lunge,zh-Hans,猛扑,全力猛扑对手进行攻击。 从而在一小段时间内 降低对手的攻击。
 move,lunge,zh-Hant,猛撲,全力猛撲對手進行攻擊。 在一小段時間內降低對手的攻擊。
+move,luster-purge,de,Scheinwerfer,"Der Anwender greift an, indem er ein grelles Licht entfesselt. Die Spezial-Verteidigung getroffener Gegner wird eventuell gesenkt."
+move,luster-purge,es,Resplandor,Fogonazo de luz que inflige daño al objetivo y puede reducir su Defensa Especial.
+move,luster-purge,fr,Lumi-Éclat,Le lanceur libère une lumière aveuglante qui frappe la cible et peut aussi baisser sa Défense Spéciale.
+move,luster-purge,it,Abbagliante,Il Pokémon sprigiona una luce abbagliante che può anche ridurre la Difesa Speciale del bersaglio.
+move,luster-purge,ja,ラスターパージ,まばゆい光を解放して攻撃する。相手の特防を下げることがある。
+move,luster-purge,ko,러스터퍼지,눈부신 빛을 발산하여 공격한다. 상대의 특수방어를 떨어뜨릴 때가 있다.
+move,luster-purge,zh-Hans,洁净光芒,释放耀眼的光芒进行攻击。 有时会降低对手的特防。
+move,luster-purge,zh-Hant,潔淨光芒,放出耀眼的光芒進行攻擊。 有時會降低對手的特防。
 move,mach-punch,de,Tempohieb,Der Anwender greift mit einem extrem schnellen Hieb an.
 move,mach-punch,es,Ultrapuño,Puñetazo de velocidad fulminante.
 move,mach-punch,fr,Mach Punch,Le lanceur donne un coup de poing à une vitesse fulgurante.
@@ -5183,6 +5359,14 @@ move,magic-room,ja,マジックルーム,まか不思議な　空間を　つく
 move,magic-room,ko,매직룸,이상한 공간을 만든다. 5턴 동안 모든 포켓몬의 도구의 효과가 사라진다.
 move,magic-room,zh-Hans,魔法空间,制造出离奇的空间。 在５回合内所有宝可梦 携带道具的效果都会消失。
 move,magic-room,zh-Hant,魔法空間,創造出非常不可思議的空間。 在５回合內，所有寶可夢 攜帶的道具都會失去效果。
+move,magma-storm,de,Lavasturm,"Der Anwender greift an, indem er unter den Füßen des Zieles einen Sturm aus lodernden Flammen entfacht, der getroffenen Gegnern kontinuierlich Schaden zufügt."
+move,magma-storm,es,Lluvia Ígnea,Provoca una tormenta de fuego alrededor del objetivo que inflige daño continuo a los rivales que permanezcan dentro.
+move,magma-storm,fr,Vortex Magma,"Le lanceur déclenche un tourbillon de feu ardent aux pieds de la cible. Tant qu’elle se trouve à l’intérieur, celle-ci subit des dégâts continus."
+move,magma-storm,it,Magmaclisma,Il Pokémon genera ai piedi del bersaglio un turbine di intense fiamme che continua a infliggere danni agli avversari che si trovano al suo interno.
+move,magma-storm,ja,マグマストーム,相手の足元から激しく燃えたぎる炎の嵐を巻き起こし中にいる相手にダメージを与え続ける。
+move,magma-storm,ko,마그마스톰,상대의 발밑으로부터 세차게 타오르는 불꽃 폭풍을 일으켜 안에 있는 상대에게 계속해서 데미지를 준다.
+move,magma-storm,zh-Hans,熔岩风暴,在对手脚下掀起 熊熊燃烧的火焰暴风， 对其中的对手持续地造成伤害。
+move,magma-storm,zh-Hant,熔岩風暴,從對手的腳下 捲起熊熊燃燒的火焰風暴， 對困在其中的對手持續造成傷害。
 move,magnet-rise,de,Magnetflug,Anwender schwebt für fünf Runden durch elektrisch erzeugten Magnetismus.
 move,magnet-rise,es,Levitón,Levita gracias a un campo magnético generado por electricidad durante cinco turnos.
 move,magnet-rise,fr,Vol Magnétik,Le lanceur utilise l’électricité pour générer un champ magnétique et léviter durant cinq tours.
@@ -5311,6 +5495,14 @@ move,mirror-coat,ja,ミラーコート,相手から　受けた　特殊攻撃�
 move,mirror-coat,ko,미러코트,상대에게 받은 특수공격의 데미지를 2배로 만들어 그 상대에게 돌려준다.
 move,mirror-coat,zh-Hans,镜面反射,从对手那里受到 特殊攻击的伤害将以 ２倍返还给同一个对手。
 move,mirror-coat,zh-Hant,鏡面反射,將來自對手的特殊攻擊傷害加倍後， 返還給該對手。
+move,mist-ball,de,Nebelball,Der Anwender greift mit einem Nebelball aus Daunen an. Der Spezial-Angriff getroffener Gegner wird eventuell gesenkt.
+move,mist-ball,es,Bola Neblina,Bola de plumas neblinosas que inflige daño al objetivo y puede reducir su Ataque Especial.
+move,mist-ball,fr,Ball’Brume,Le lanceur envoie une bulle de brume qui inflige des dégâts à la cible et peut aussi réduire son Attaque Spéciale.
+move,mist-ball,it,Foschisfera,Il Pokémon attacca avvolgendo il bersaglio in una sfera di nebbia. Può anche ridurne l’Attacco Speciale.
+move,mist-ball,ja,ミストボール,霧状の羽毛で包みこみ攻撃する。相手の特攻を下げることがある。
+move,mist-ball,ko,미스트볼,안개의 깃털로 둘러싸 공격한다. 상대의 특수공격을 떨어뜨릴 때가 있다.
+move,mist-ball,zh-Hans,薄雾球,用围绕着雾状 羽毛的球进行攻击。 有时会降低对手的特攻。
+move,mist-ball,zh-Hant,薄霧球,將霧狀的羽毛聚集成團進行攻擊。 有時會降低對手的特攻。
 move,misty-explosion,de,Nebelexplosion,"Der Anwender greift alle Pokémon im Umkreis an und wird danach kampfunfähig. Die Stärke dieser Attacke steigt, wenn ein Nebelfeld aktiv ist."
 move,misty-explosion,es,Bruma Explosiva,"Ataca a los Pokémon adyacentes, pero se debilita de inmediato. La potencia del movimiento aumenta si el terreno está cubierto por un campo de niebla."
 move,misty-explosion,fr,Explo-Brume,"Le lanceur frappe tous les Pokémon autour de lui en explosant, ce qui le met K.O. La puissance de cette attaque augmente si un champ brumeux est actif."
@@ -5463,6 +5655,14 @@ move,octolock,ja,たこがため,相手を逃げられなくする。かため�
 move,octolock,ko,문어굳히기,상대를 도망칠 수 없게 한다. 굳히기에 당한 상대는 한동안 방어와 특수방어가 계속 떨어진다.
 move,octolock,zh-Hans,蛸固,让对手无法逃走。 对手被固定后，会在一段时间内 持续降低防御和特防。
 move,octolock,zh-Hant,蛸固,讓對手無法逃走。 對手被纏住後，在一段時間內 防禦和特防會持續降低。
+move,order-up,de,Auftischen,"Der Anwender greift mit geübten Bewegungen an. Trägt er ein Nigiragi im Maul, erhöht sich je nach dessen Form ein Statuswert des Anwenders."
+move,order-up,es,Oído Cocina,"Ataca con porte gallardo. Si lleva un Tatsugiri en la boca, aumenta una de sus características en función de la forma de este último."
+move,order-up,fr,Plat du Jour,"Le lanceur attaque avec adresse et élégance. S’il a un Nigirigon dans la gueule, une de ses stats augmente en fonction de la forme de celui-ci."
+move,order-up,it,Alta Cucina,"Il Pokémon attacca con deliziose movenze. Se ha in bocca un Tatsugiri, una sua statistica aumenta in base alla forma di quest’ultimo."
+move,order-up,ja,いっちょうあがり,いなせな身のこなしで攻撃。口の中にシャリタツがいるとそのすがたによって能力が上がる。
+move,order-up,ko,한판내기,멋들어진 몸놀림으로 공격한다. 입속에 싸리용이 있으면 싸리용의 모습에 따라 능력이 올라간다.
+move,order-up,zh-Hans,上菜,以潇洒的身手进行攻击。 若口中有米立龙， 会按其样子提高能力。
+move,order-up,zh-Hant,上菜,以瀟灑的身段進行攻擊。 若口中有米立龍， 會依米立龍的姿勢而提高不同能力。
 move,outrage,de,Wutanfall,Der Anwender gerät in Rage und greift an. Nach Einsatz der Attacke ist er verwirrt.
 move,outrage,es,Enfado,"El usuario ataca enfurecido y, después, se queda confuso."
 move,outrage,fr,Colère,Le lanceur enrage et attaque avant de devenir confus.
@@ -6751,6 +6951,14 @@ move,thunder,ja,かみなり,激しい雷を落として攻撃する。相手を
 move,thunder,ko,번개,강한 번개를 떨어뜨려 공격한다. 상대를 마비 상태로 만들 때가 있다.
 move,thunder,zh-Hans,打雷,劈下暴雷进行攻击。 有时也会让对手陷入麻痹状态。
 move,thunder,zh-Hant,打雷,劈下暴雷進行攻擊。 有時還會讓對手陷入麻痺狀態。
+move,thunder-cage,de,Blitzgefängnis,Das Ziel wird für vier bis fünf Runden in einem elektrischen Käfig gefangen.
+move,thunder-cage,es,Electrojaula,El objetivo queda atrapado en una jaula electrificada que permanece en el terreno de cuatro a cinco turnos.
+move,thunder-cage,fr,Voltageôle,"Le lanceur frappe la cible, et le piège dans une prison électrique qui dure de quatre à cinq tours."
+move,thunder-cage,it,Elettrogabbia,"Il Pokémon attacca il bersaglio imprigionandolo in una gabbia di elettricità, che sprigiona corrente per quattro o cinque turni."
+move,thunder-cage,ja,サンダープリズン,ほとばしる　電気の　おりの　中に４ー５ターンの　間相手を　閉じこめて　攻撃する。
+move,thunder-cage,ko,썬더프리즌,전기가 흐르는 우리 안에 4~5턴 동안 상대를 가두어 공격한다.
+move,thunder-cage,zh-Hans,雷电囚笼,将对手困在 电流四溅的囚笼中， 在４～５回合内进行攻击。
+move,thunder-cage,zh-Hant,雷電囚籠,將對手困在 電流奔竄的電牢中， 在４～５回合內進行攻擊。
 move,thunder-fang,de,Donnerzahn,Der Anwender beißt mit elektrifizierten Fangzähnen zu. Getroffene Gegner schrecken eventuell zurück oder werden paralysiert.
 move,thunder-fang,es,Colmillo Rayo,El usuario muerde al objetivo con colmillos electrificados y puede hacer que se amedrente o se paralice.
 move,thunder-fang,fr,Crocs Éclair,Le lanceur inflige une morsure électrifiée à la cible. Peut aussi la paralyser ou l’apeurer.
@@ -7924,6 +8132,14 @@ pokemon,clefable-mega,ja,メガピクシー,
 pokemon,clefable-mega,ko,메가픽시,
 pokemon,clefable-mega,zh-Hans,超级皮可西,
 pokemon,clefable-mega,zh-Hant,超級皮可西,
+pokemon,cobalion,de,Kobalium,
+pokemon,cobalion,es,Cobalion,
+pokemon,cobalion,fr,Cobaltium,
+pokemon,cobalion,it,Cobalion,
+pokemon,cobalion,ja,コバルオン,
+pokemon,cobalion,ko,코바르온,
+pokemon,cobalion,zh-Hans,勾帕路翁,
+pokemon,cobalion,zh-Hant,勾帕路翁,
 pokemon,cofagrigus,de,Echnatoll,
 pokemon,cofagrigus,es,Cofagrigus,
 pokemon,cofagrigus,fr,Tutankafer,
@@ -7964,6 +8180,14 @@ pokemon,crabominable-mega,ja,メガケケンカニ,
 pokemon,crabominable-mega,ko,메가모단단게,
 pokemon,crabominable-mega,zh-Hans,超级好胜毛蟹,
 pokemon,crabominable-mega,zh-Hant,超級好勝毛蟹,
+pokemon,cryogonal,de,Frigometri,
+pokemon,cryogonal,es,Cryogonal,
+pokemon,cryogonal,fr,Hexagel,
+pokemon,cryogonal,it,Cryogonal,
+pokemon,cryogonal,ja,フリージオ,
+pokemon,cryogonal,ko,프리지오,
+pokemon,cryogonal,zh-Hans,几何雪花,
+pokemon,cryogonal,zh-Hant,幾何雪花,
 pokemon,decidueye,de,Silvarro,
 pokemon,decidueye,es,Decidueye,
 pokemon,decidueye,fr,Archéduc,
@@ -8212,6 +8436,14 @@ pokemon,feraligatr-mega,ja,メガオーダイル,
 pokemon,feraligatr-mega,ko,메가장크로다일,
 pokemon,feraligatr-mega,zh-Hans,超级大力鳄,
 pokemon,feraligatr-mega,zh-Hant,超級大力鱷,
+pokemon,flamigo,de,Flaminkno,
+pokemon,flamigo,es,Flamigo,
+pokemon,flamigo,fr,Flamenroule,
+pokemon,flamigo,it,Flamigo,
+pokemon,flamigo,ja,カラミンゴ,
+pokemon,flamigo,ko,꼬이밍고,
+pokemon,flamigo,zh-Hans,缠红鹤,
+pokemon,flamigo,zh-Hant,纏紅鶴,
 pokemon,flapple,de,Drapfel,
 pokemon,flapple,es,Flapple,
 pokemon,flapple,fr,Pomdrapi,
@@ -8252,6 +8484,14 @@ pokemon,florges,ja,フラージェス,
 pokemon,florges,ko,플라제스,
 pokemon,florges,zh-Hans,花洁夫人,
 pokemon,florges,zh-Hant,花潔夫人,
+pokemon,flygon,de,Libelldra,
+pokemon,flygon,es,Flygon,
+pokemon,flygon,fr,Libégon,
+pokemon,flygon,it,Flygon,
+pokemon,flygon,ja,フライゴン,
+pokemon,flygon,ko,플라이곤,
+pokemon,flygon,zh-Hans,沙漠蜻蜓,
+pokemon,flygon,zh-Hant,沙漠蜻蜓,
 pokemon,forretress,de,Forstellka,
 pokemon,forretress,es,Forretress,
 pokemon,forretress,fr,Foretress,
@@ -8516,6 +8756,14 @@ pokemon,gourgeist-super,ja,パンプジン（とくだいサイズ）,
 pokemon,gourgeist-super,ko,펌킨인 (특대 사이즈),
 pokemon,gourgeist-super,zh-Hans,南瓜怪人（特大尺寸）,
 pokemon,gourgeist-super,zh-Hant,南瓜怪人（特大尺寸）,
+pokemon,grafaiai,de,Affiti,
+pokemon,grafaiai,es,Grafaiai,
+pokemon,grafaiai,fr,Tag-Tag,
+pokemon,grafaiai,it,Grafaiai,
+pokemon,grafaiai,ja,タギングル,
+pokemon,grafaiai,ko,태깅구르,
+pokemon,grafaiai,zh-Hans,涂标客,
+pokemon,grafaiai,zh-Hant,塗標客,
 pokemon,grapploct,de,Kaocto,
 pokemon,grapploct,es,Grapploct,
 pokemon,grapploct,fr,Krakos,
@@ -8548,6 +8796,14 @@ pokemon,grimmsnarl,ja,オーロンゲ,
 pokemon,grimmsnarl,ko,오롱털,
 pokemon,grimmsnarl,zh-Hans,长毛巨魔,
 pokemon,grimmsnarl,zh-Hant,長毛巨魔,
+pokemon,grumpig,de,Groink,
+pokemon,grumpig,es,Grumpig,
+pokemon,grumpig,fr,Groret,
+pokemon,grumpig,it,Grumpig,
+pokemon,grumpig,ja,ブーピッグ,
+pokemon,grumpig,ko,피그킹,
+pokemon,grumpig,zh-Hans,噗噗猪,
+pokemon,grumpig,zh-Hant,噗噗豬,
 pokemon,gyarados,de,Garados,
 pokemon,gyarados,es,Gyarados,
 pokemon,gyarados,fr,Léviator,
@@ -8740,6 +8996,14 @@ pokemon,kangaskhan-mega,ja,メガガルーラ,
 pokemon,kangaskhan-mega,ko,메가캥카,
 pokemon,kangaskhan-mega,zh-Hans,超级袋兽,
 pokemon,kangaskhan-mega,zh-Hant,超級袋獸,
+pokemon,kecleon,de,Kecleon,
+pokemon,kecleon,es,Kecleon,
+pokemon,kecleon,fr,Kecleon,
+pokemon,kecleon,it,Kecleon,
+pokemon,kecleon,ja,カクレオン,
+pokemon,kecleon,ko,켈리몬,
+pokemon,kecleon,zh-Hans,变隐龙,
+pokemon,kecleon,zh-Hant,變隱龍,
 pokemon,kingambit,de,Gladimperio,
 pokemon,kingambit,es,Kingambit,
 pokemon,kingambit,fr,Scalpereur,
@@ -8780,6 +9044,38 @@ pokemon,krookodile,ja,ワルビアル,
 pokemon,krookodile,ko,악비아르,
 pokemon,krookodile,zh-Hans,流氓鳄,
 pokemon,krookodile,zh-Hant,流氓鱷,
+pokemon,latias,de,Latias,
+pokemon,latias,es,Latias,
+pokemon,latias,fr,Latias,
+pokemon,latias,it,Latias,
+pokemon,latias,ja,ラティアス,
+pokemon,latias,ko,라티아스,
+pokemon,latias,zh-Hans,拉帝亚斯,
+pokemon,latias,zh-Hant,拉帝亞斯,
+pokemon,latias-mega,de,Mega-Latias,
+pokemon,latias-mega,es,Mega-Latias,
+pokemon,latias-mega,fr,Méga-Latias,
+pokemon,latias-mega,it,MegaLatias,
+pokemon,latias-mega,ja,メガラティアス,
+pokemon,latias-mega,ko,메가라티아스,
+pokemon,latias-mega,zh-Hans,超级拉帝亚斯,
+pokemon,latias-mega,zh-Hant,超級拉帝亞斯,
+pokemon,latios,de,Latios,
+pokemon,latios,es,Latios,
+pokemon,latios,fr,Latios,
+pokemon,latios,it,Latios,
+pokemon,latios,ja,ラティオス,
+pokemon,latios,ko,라티오스,
+pokemon,latios,zh-Hans,拉帝欧斯,
+pokemon,latios,zh-Hant,拉帝歐斯,
+pokemon,latios-mega,de,Mega-Latios,
+pokemon,latios-mega,es,Mega-Latios,
+pokemon,latios-mega,fr,Méga-Latios,
+pokemon,latios-mega,it,MegaLatios,
+pokemon,latios-mega,ja,メガラティオス,
+pokemon,latios-mega,ko,메가라티오스,
+pokemon,latios-mega,zh-Hans,超级拉帝欧斯,
+pokemon,latios-mega,zh-Hant,超級拉帝歐斯,
 pokemon,leafeon,de,Folipurba,
 pokemon,leafeon,es,Leafeon,
 pokemon,leafeon,fr,Phyllali,
@@ -9264,6 +9560,14 @@ pokemon,polteageist,ja,ポットデス,
 pokemon,polteageist,ko,포트데스,
 pokemon,polteageist,zh-Hans,怖思壶,
 pokemon,polteageist,zh-Hant,怖思壺,
+pokemon,porygon-z,de,Porygon-Z,
+pokemon,porygon-z,es,Porygon-Z,
+pokemon,porygon-z,fr,Porygon-Z,
+pokemon,porygon-z,it,Porygon-Z,
+pokemon,porygon-z,ja,ポリゴンＺ,
+pokemon,porygon-z,ko,폴리곤Z,
+pokemon,porygon-z,zh-Hans,多边兽乙型,
+pokemon,porygon-z,zh-Hant,多邊獸Ｚ,
 pokemon,primarina,de,Primarene,
 pokemon,primarina,es,Primarina,
 pokemon,primarina,fr,Oratoria,
@@ -9344,6 +9648,54 @@ pokemon,rampardos,ja,ラムパルド,
 pokemon,rampardos,ko,램펄드,
 pokemon,rampardos,zh-Hans,战槌龙,
 pokemon,rampardos,zh-Hant,戰槌龍,
+pokemon,regice,de,Regice,
+pokemon,regice,es,Regice,
+pokemon,regice,fr,Regice,
+pokemon,regice,it,Regice,
+pokemon,regice,ja,レジアイス,
+pokemon,regice,ko,레지아이스,
+pokemon,regice,zh-Hans,雷吉艾斯,
+pokemon,regice,zh-Hant,雷吉艾斯,
+pokemon,regidrago,de,Regidrago,
+pokemon,regidrago,es,Regidrago,
+pokemon,regidrago,fr,Regidrago,
+pokemon,regidrago,it,Regidrago,
+pokemon,regidrago,ja,レジドラゴ,
+pokemon,regidrago,ko,레지드래고,
+pokemon,regidrago,zh-Hans,雷吉铎拉戈,
+pokemon,regidrago,zh-Hant,雷吉鐸拉戈,
+pokemon,regieleki,de,Regieleki,
+pokemon,regieleki,es,Regieleki,
+pokemon,regieleki,fr,Regieleki,
+pokemon,regieleki,it,Regieleki,
+pokemon,regieleki,ja,レジエレキ,
+pokemon,regieleki,ko,레지에레키,
+pokemon,regieleki,zh-Hans,雷吉艾勒奇,
+pokemon,regieleki,zh-Hant,雷吉艾勒奇,
+pokemon,regigigas,de,Regigigas,
+pokemon,regigigas,es,Regigigas,
+pokemon,regigigas,fr,Regigigas,
+pokemon,regigigas,it,Regigigas,
+pokemon,regigigas,ja,レジギガス,
+pokemon,regigigas,ko,레지기가스,
+pokemon,regigigas,zh-Hans,雷吉奇卡斯,
+pokemon,regigigas,zh-Hant,雷吉奇卡斯,
+pokemon,regirock,de,Regirock,
+pokemon,regirock,es,Regirock,
+pokemon,regirock,fr,Regirock,
+pokemon,regirock,it,Regirock,
+pokemon,regirock,ja,レジロック,
+pokemon,regirock,ko,레지락,
+pokemon,regirock,zh-Hans,雷吉洛克,
+pokemon,regirock,zh-Hant,雷吉洛克,
+pokemon,registeel,de,Registeel,
+pokemon,registeel,es,Registeel,
+pokemon,registeel,fr,Registeel,
+pokemon,registeel,it,Registeel,
+pokemon,registeel,ja,レジスチル,
+pokemon,registeel,ko,레지스틸,
+pokemon,registeel,zh-Hans,雷吉斯奇鲁,
+pokemon,registeel,zh-Hant,雷吉斯奇魯,
 pokemon,reuniclus,de,Zytomega,
 pokemon,reuniclus,es,Reuniclus,
 pokemon,reuniclus,fr,Symbios,
@@ -9584,6 +9936,14 @@ pokemon,serperior,ja,ジャローダ,
 pokemon,serperior,ko,샤로다,
 pokemon,serperior,zh-Hans,君主蛇,
 pokemon,serperior,zh-Hant,君主蛇,
+pokemon,seviper,de,Vipitis,
+pokemon,seviper,es,Seviper,
+pokemon,seviper,fr,Séviper,
+pokemon,seviper,it,Seviper,
+pokemon,seviper,ja,ハブネーク,
+pokemon,seviper,ko,세비퍼,
+pokemon,seviper,zh-Hans,饭匙蛇,
+pokemon,seviper,zh-Hant,飯匙蛇,
 pokemon,sharpedo,de,Tohaido,
 pokemon,sharpedo,es,Sharpedo,
 pokemon,sharpedo,fr,Sharpedo,
@@ -9884,6 +10244,14 @@ pokemon,tauros-paldea-combat,fr,Tauros de Paldea Race Combative,
 pokemon,tauros-paldea-combat,ja,ケンタロス（パルデアのすがた）,
 pokemon,tauros-paldea-combat,zh-Hans,肯泰罗（帕底亚的样子（斗战种））,
 pokemon,tauros-paldea-combat,zh-Hant,肯泰羅（帕底亞的樣子（鬥戰種））,
+pokemon,terrakion,de,Terrakium,
+pokemon,terrakion,es,Terrakion,
+pokemon,terrakion,fr,Terrakium,
+pokemon,terrakion,it,Terrakion,
+pokemon,terrakion,ja,テラキオン,
+pokemon,terrakion,ko,테라키온,
+pokemon,terrakion,zh-Hans,代拉基翁,
+pokemon,terrakion,zh-Hant,代拉基翁,
 pokemon,thievul,de,Gaunux,
 pokemon,thievul,es,Thievul,
 pokemon,thievul,fr,Roublenard,
@@ -10076,6 +10444,14 @@ pokemon,vileplume,ja,ラフレシア,
 pokemon,vileplume,ko,라플레시아,
 pokemon,vileplume,zh-Hans,霸王花,
 pokemon,vileplume,zh-Hant,霸王花,
+pokemon,virizion,de,Viridium,
+pokemon,virizion,es,Virizion,
+pokemon,virizion,fr,Viridium,
+pokemon,virizion,it,Virizion,
+pokemon,virizion,ja,ビリジオン,
+pokemon,virizion,ko,비리디온,
+pokemon,virizion,zh-Hans,毕力吉翁,
+pokemon,virizion,zh-Hant,畢力吉翁,
 pokemon,vivillon,de,Vivillon,
 pokemon,vivillon,es,Vivillon,
 pokemon,vivillon,fr,Prismillon,
@@ -10132,6 +10508,14 @@ pokemon,wyrdeer,ja,アヤシシ,
 pokemon,wyrdeer,ko,신비록,
 pokemon,wyrdeer,zh-Hans,诡角鹿,
 pokemon,wyrdeer,zh-Hant,詭角鹿,
+pokemon,zangoose,de,Sengo,
+pokemon,zangoose,es,Zangoose,
+pokemon,zangoose,fr,Mangriff,
+pokemon,zangoose,it,Zangoose,
+pokemon,zangoose,ja,ザングース,
+pokemon,zangoose,ko,쟝고,
+pokemon,zangoose,zh-Hans,猫鼬斩,
+pokemon,zangoose,zh-Hant,貓鼬斬,
 pokemon,zoroark,de,Zoroark,
 pokemon,zoroark,es,Zoroark,
 pokemon,zoroark,fr,Zoroark,
