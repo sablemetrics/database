@@ -2455,6 +2455,8 @@ item,heat-rock,ja,あついいわ,持たせた　ポケモンが日差しを　�
 item,heat-rock,ko,뜨거운바위,지니게 한 포켓몬이 햇살이 강한 날씨로 만들면 여느 때보다 쾌청의 지속 시간이 길어진다.
 item,heat-rock,zh-Hans,炽热岩石,携带它的宝可梦让日照变强烈的话，晴天的时间就会比平时更长。
 item,heat-rock,zh-Hant,熾熱岩石,攜帶它的寶可夢讓日照增強的話，晴天的時間就會比平時更長。
+item,heatranite,fr,Heatranite,
+item,heatranite,it,Heatranite,
 item,heracronite,de,Skarabornit,"Einer der mysteriösen Mega-Steine. Wird er von einem Skaraborn getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
 item,heracronite,es,Heracrossita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Heracross en combate.
 item,heracronite,fr,Scarhinoïte,"Une variété de Méga-Gemme. Tenue par un Scarhino, elle lui permet de méga-évoluer durant un combat."
@@ -2519,6 +2521,10 @@ item,kings-rock,ja,おうじゃのしるし,持たせると攻撃してダメー
 item,kings-rock,ko,왕의징표석,지니게 하면 공격하여 데미지를 주었을 때 상대를 풀죽게 만들 때가 있다.
 item,kings-rock,zh-Hans,王者之证,携带后进行攻击，在造成伤害时，有时会让对手畏缩。
 item,kings-rock,zh-Hant,王者之證,攜帶後進行攻擊，並造成傷害時，有時會讓對手畏縮。
+item,latiasite,fr,Latiasite,
+item,latiasite,it,Latiasite,
+item,latiosite,fr,Latiosite,
+item,latiosite,it,Latiosite,
 item,leek,de,Lauchstange,"Ein Item, das von Porenta und Lauchzelot getragen werden kann. Diese lange Lauchstange erhöht die Volltrefferquote stark."
 item,leek,es,Puerro,Puerro muy largo y duro que aumenta la probabilidad de asestar un golpe crítico. Debe llevarlo Farfetch’d o Sirfetch’d.
 item,leek,fr,Poireau,Objet à faire tenir à Canarticho ou à Palarticho. Un poireau très long et solide qui augmente son taux de critiques.
@@ -2887,6 +2893,14 @@ item,rocky-helmet,ja,ゴツゴツメット,ポケモンに持たせると攻撃�
 item,rocky-helmet,ko,울퉁불퉁멧,포켓몬에게 지니게 하면 상대가 공격으로 접촉했을 때 데미지를 준다.
 item,rocky-helmet,zh-Hans,凸凸头盔,让宝可梦携带后，能对用攻击触碰到自己的对手造成伤害。
 item,rocky-helmet,zh-Hant,凸凸頭盔,讓寶可夢攜帶後，會對用攻擊接觸到自己的對手造成傷害。
+item,roseli-berry,de,Hibisbeere,
+item,roseli-berry,es,Baya Hibis,
+item,roseli-berry,fr,Baie Selro,
+item,roseli-berry,it,Baccarcadè,
+item,roseli-berry,ja,ロゼルのみ,
+item,roseli-berry,ko,로셀열매,
+item,roseli-berry,zh-Hans,洛玫果,
+item,roseli-berry,zh-Hant,洛玫果,
 item,sablenite,de,Zobirisnit,"Einer der mysteriösen Mega-Steine. Wird er von einem Zobiris getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
 item,sablenite,es,Sableynita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Sableye en combate.
 item,sablenite,fr,Ténéfixite,"Une variété de Méga-Gemme. Tenue par un Ténéfix, elle lui permet de méga-évoluer durant un combat."

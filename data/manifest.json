@@ -26,12 +26,12 @@
   },
   {
    "table": "items.csv",
-   "rows": 174,
+   "rows": 178,
    "files": [
     {
      "path": "items.csv",
-     "rows": 174,
-     "bytes": 20815
+     "rows": 178,
+     "bytes": 21153
     }
    ]
   },
@@ -42,7 +42,7 @@
     {
      "path": "moves.csv",
      "rows": 520,
-     "bytes": 109823
+     "bytes": 110147
     }
    ]
   },
@@ -53,7 +53,7 @@
     {
      "path": "pokemon.csv",
      "rows": 374,
-     "bytes": 28262
+     "bytes": 28303
     }
    ]
   },
@@ -103,12 +103,12 @@
   },
   {
    "table": "format_items.csv",
-   "rows": 605,
+   "rows": 609,
    "files": [
     {
      "path": "format_items.csv",
-     "rows": 605,
-     "bytes": 16169
+     "rows": 609,
+     "bytes": 16274
     }
    ]
   },
@@ -173,6 +173,28 @@
    ]
   },
   {
+   "table": "source_usage.csv",
+   "rows": 22042,
+   "files": [
+    {
+     "path": "source_usage.csv",
+     "rows": 22042,
+     "bytes": 1623712
+    }
+   ]
+  },
+  {
+   "table": "source_meta.csv",
+   "rows": 7,
+   "files": [
+    {
+     "path": "source_meta.csv",
+     "rows": 7,
+     "bytes": 454
+    }
+   ]
+  },
+  {
    "table": "game_changes.csv",
    "rows": 50,
    "files": [
@@ -185,12 +207,12 @@
   },
   {
    "table": "legacy_dex.csv",
-   "rows": 1737,
+   "rows": 1735,
    "files": [
     {
      "path": "legacy_dex.csv",
-     "rows": 1737,
-     "bytes": 481465
+     "rows": 1735,
+     "bytes": 481177
     }
    ]
   },
@@ -294,12 +316,12 @@
   },
   {
    "table": "localized_names.csv",
-   "rows": 10677,
+   "rows": 10691,
    "files": [
     {
      "path": "localized_names.csv",
-     "rows": 10677,
-     "bytes": 1068949
+     "rows": 10691,
+     "bytes": 1069407
     }
    ]
   }

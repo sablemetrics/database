@@ -18,21 +18,23 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | --- | ---: | --- |
 | [natures.csv](data/natures.csv) | 25 | Natures and the stats they raise and lower |
 | [abilities.csv](data/abilities.csv) | 228 | Abilities and what they do |
-| [items.csv](data/items.csv) | 174 | Held items and what they do |
+| [items.csv](data/items.csv) | 178 | Held items and what they do |
 | [moves.csv](data/moves.csv) | 520 | Moves: type, category, power, accuracy, PP, priority, target, effects |
 | [pokemon.csv](data/pokemon.csv) | 374 | Pokémon and Megas: types, base stats, Mega stones |
 | [pokemon_abilities.csv](data/pokemon_abilities.csv) | 768 | Which abilities each Pokémon can have |
 | [learnsets.csv](data/learnsets.csv) | 23,211 | Which moves each Pokémon can learn |
 | [formats.csv](data/formats.csv) | 5 | Formats and regulations, with their official dates |
 | [format_pokemon.csv](data/format_pokemon.csv) | 1,313 | The Pokémon legal in each regulation |
-| [format_items.csv](data/format_items.csv) | 605 | The items legal in each regulation |
+| [format_items.csv](data/format_items.csv) | 609 | The items legal in each regulation |
 | [tournaments.csv](data/tournaments.csv) | 677 | Tournaments: date, region, size, top cut |
 | [teams.csv](data/teams.csv) | 30,353 | Each player's result at a tournament: placement, record, opponents' win rates |
 | [team_members/](team_members/) (2 parts) | 179,259 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
 | [matches.csv](data/matches.csv) | 66,485 | Round-by-round results: who played whom and who won |
 | [mechanics_changes.csv](data/mechanics_changes.csv) | 6 | Balance changes per regulation (a move's accuracy, power or effect chance changing) |
+| [source_usage.csv](data/source_usage.csv) | 22,042 | Each format as Pokémon Showdown sees it: usage from its replays and Smogon's monthly ladder statistics, and Smogon's sample sets |
+| [source_meta.csv](data/source_meta.csv) | 7 | What source_usage.csv stands on per format: games or battles counted, and when |
 | [game_changes.csv](data/game_changes.csv) | 50 | Other changes per regulation: moves Pokémon can newly learn, ability texts, Pokémon stats, types or abilities |
-| [legacy_dex.csv](data/legacy_dex.csv) | 1,737 | Pokémon, moves, abilities and items from other games, not available yet (reference only) |
+| [legacy_dex.csv](data/legacy_dex.csv) | 1,735 | Pokémon, moves, abilities and items from other games, not available yet (reference only) |
 | [legacy_events.csv](data/legacy_events.csv) | 137 | Official events from earlier games (training data for the mechanics models) |
 | [legacy_teams/](legacy_teams/) (3 parts) | 59,193 | Team sheets from those events (no player names) |
 | [legacy_matches.csv](data/legacy_matches.csv) | 240,109 | Round-by-round results from those events |
@@ -41,7 +43,7 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [ranked_detail.csv](data/ranked_detail.csv) | 64,986 | Each ranked Pokémon's most used moves, items, abilities, natures (with shares) and teammates |
 | [ranked_spreads.csv](data/ranked_spreads.csv) | 45,203 | Each ranked Pokémon's most used stat point spreads, with shares |
 | [upcoming_events.csv](data/upcoming_events.csv) | 83 | Upcoming official events: name, dates, place |
-| [localized_names.csv](data/localized_names.csv) | 10,677 | Pokémon, moves, abilities, items, natures and types in Spanish, French, German, Italian, Japanese, Korean and Chinese (official names, with the game's short text where there is one) |
+| [localized_names.csv](data/localized_names.csv) | 10,691 | Pokémon, moves, abilities, items, natures and types in Spanish, French, German, Italian, Japanese, Korean and Chinese (official names, with the game's short text where there is one) |
 
 Every file is UTF-8 CSV with a header row and LF line endings. A large table is split into parts of at most 20 MB
 (each with the header row), well under GitHub's limits; `manifest.json` lists every file with its row count, so an app
