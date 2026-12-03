@@ -163,12 +163,23 @@
   },
   {
    "table": "mechanics_changes.csv",
-   "rows": 2,
+   "rows": 6,
    "files": [
     {
      "path": "mechanics_changes.csv",
-     "rows": 2,
-     "bytes": 187
+     "rows": 6,
+     "bytes": 335
+    }
+   ]
+  },
+  {
+   "table": "game_changes.csv",
+   "rows": 50,
+   "files": [
+    {
+     "path": "game_changes.csv",
+     "rows": 50,
+     "bytes": 2022
     }
    ]
   },

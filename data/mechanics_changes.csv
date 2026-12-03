@@ -1,3 +1,7 @@
 regulation,kind,name,field,old_value,new_value,note
+M-D,move,Frost Breath,accuracy,90,100,
+M-D,move,Metal Sound,accuracy,85,100,
 M-D,move,Rock Slide,accuracy,90,95,Regulation M-D balance change
 M-D,move,Rock Slide,flinch_chance,30,20,Regulation M-D balance change
+M-D,move,Screech,accuracy,85,100,
+M-D,move,Steel Wing,accuracy,90,100,
