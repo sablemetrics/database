@@ -174,12 +174,12 @@
   },
   {
    "table": "source_usage.csv",
-   "rows": 22042,
+   "rows": 30839,
    "files": [
     {
      "path": "source_usage.csv",
-     "rows": 22042,
-     "bytes": 1623712
+     "rows": 30839,
+     "bytes": 2221521
     }
    ]
   },
@@ -190,7 +190,7 @@
     {
      "path": "source_meta.csv",
      "rows": 7,
-     "bytes": 454
+     "bytes": 464
     }
    ]
   },
@@ -310,18 +310,18 @@
     {
      "path": "upcoming_events.csv",
      "rows": 83,
-     "bytes": 5850
+     "bytes": 5854
     }
    ]
   },
   {
    "table": "localized_names.csv",
-   "rows": 10691,
+   "rows": 10717,
    "files": [
     {
      "path": "localized_names.csv",
-     "rows": 10691,
-     "bytes": 1069407
+     "rows": 10717,
+     "bytes": 1073708
     }
    ]
   }

@@ -2455,8 +2455,14 @@ item,heat-rock,ja,あついいわ,持たせた　ポケモンが日差しを　�
 item,heat-rock,ko,뜨거운바위,지니게 한 포켓몬이 햇살이 강한 날씨로 만들면 여느 때보다 쾌청의 지속 시간이 길어진다.
 item,heat-rock,zh-Hans,炽热岩石,携带它的宝可梦让日照变强烈的话，晴天的时间就会比平时更长。
 item,heat-rock,zh-Hant,熾熱岩石,攜帶它的寶可夢讓日照增強的話，晴天的時間就會比平時更長。
-item,heatranite,fr,Heatranite,
-item,heatranite,it,Heatranite,
+item,heatranite,de,Heatranit,"Einer der mysteriösen Mega-Steine. Wird er von einem Heatran getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
+item,heatranite,es,Heatranita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Heatran en combate.
+item,heatranite,fr,Heatranite,"Une variété de Méga-Gemme. Tenue par Heatran, elle lui permet de méga-évoluer durant un combat."
+item,heatranite,it,Heatranita,"Una delle misteriose Megapietre. Data a Heatran, gli permette di megaevolversi durante la lotta."
+item,heatranite,ja,ヒードラナイト,ヒードランに持たせておくと戦いのときメガシンカができる不思議なメガストーンの一種。
+item,heatranite,ko,히드런나이트,히드런에게 지니게 하면 배틀할 때 메가진화할 수 있는 신비한 메가스톤의 일종.
+item,heatranite,zh-Hans,席多蓝恩进化石,让席多蓝恩携带后，在战斗时就能进行超级进化的一种神奇超级石。
+item,heatranite,zh-Hant,席多藍恩進化石,讓席多藍恩攜帶後，在戰鬥時就能進行超級進化的一種神奇超級石。
 item,heracronite,de,Skarabornit,"Einer der mysteriösen Mega-Steine. Wird er von einem Skaraborn getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
 item,heracronite,es,Heracrossita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Heracross en combate.
 item,heracronite,fr,Scarhinoïte,"Une variété de Méga-Gemme. Tenue par un Scarhino, elle lui permet de méga-évoluer durant un combat."
@@ -2521,10 +2527,22 @@ item,kings-rock,ja,おうじゃのしるし,持たせると攻撃してダメー
 item,kings-rock,ko,왕의징표석,지니게 하면 공격하여 데미지를 주었을 때 상대를 풀죽게 만들 때가 있다.
 item,kings-rock,zh-Hans,王者之证,携带后进行攻击，在造成伤害时，有时会让对手畏缩。
 item,kings-rock,zh-Hant,王者之證,攜帶後進行攻擊，並造成傷害時，有時會讓對手畏縮。
-item,latiasite,fr,Latiasite,
-item,latiasite,it,Latiasite,
-item,latiosite,fr,Latiosite,
-item,latiosite,it,Latiosite,
+item,latiasite,de,Latiasnit,"Einer der mysteriösen Mega-Steine. Wird er von einem Latias getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
+item,latiasite,es,Latiasita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Latias en combate.
+item,latiasite,fr,Latiasite,"Une variété de Méga-Gemme. Tenue par Latias, elle lui permet de méga-évoluer durant un combat."
+item,latiasite,it,Latiasite,"Una delle misteriose Megapietre. Data a Latias, gli permette di megaevolversi durante la lotta."
+item,latiasite,ja,ラティアスナイト,ラティアスに持たせておくと戦いのときメガシンカができる不思議なメガストーンの一種。
+item,latiasite,ko,라티아스나이트,라티아스에게 지니게 하면 배틀할 때 메가진화할 수 있는 신비한 메가스톤의 일종.
+item,latiasite,zh-Hans,拉帝亚斯进化石,让拉帝亚斯携带后，在战斗时就能进行超级进化的一种神奇超级石。
+item,latiasite,zh-Hant,拉帝亞斯進化石,讓拉帝亞斯攜帶後，在戰鬥時就能進行超級進化的一種神奇超級石。
+item,latiosite,de,Latiosnit,"Einer der mysteriösen Mega-Steine. Wird er von einem Latios getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
+item,latiosite,es,Latiosita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Latios en combate.
+item,latiosite,fr,Latiosite,"Une variété de Méga-Gemme. Tenue par Latios, elle lui permet de méga-évoluer durant un combat."
+item,latiosite,it,Latiosite,"Una delle misteriose Megapietre. Data a Latios, gli permette di megaevolversi durante la lotta."
+item,latiosite,ja,ラティオスナイト,ラティオスに持たせておくと戦いのときメガシンカができる不思議なメガストーンの一種。
+item,latiosite,ko,라티오스나이트,라티오스에게 지니게 하면 배틀할 때 메가진화할 수 있는 신비한 메가스톤의 일종.
+item,latiosite,zh-Hans,拉帝欧斯进化石,让拉帝欧斯携带后，在战斗时就能进行超级进化的一种神奇超级石。
+item,latiosite,zh-Hant,拉帝歐斯進化石,讓拉帝歐斯攜帶後，在戰鬥時就能進行超級進化的一種神奇超級石。
 item,leek,de,Lauchstange,"Ein Item, das von Porenta und Lauchzelot getragen werden kann. Diese lange Lauchstange erhöht die Volltrefferquote stark."
 item,leek,es,Puerro,Puerro muy largo y duro que aumenta la probabilidad de asestar un golpe crítico. Debe llevarlo Farfetch’d o Sirfetch’d.
 item,leek,fr,Poireau,Objet à faire tenir à Canarticho ou à Palarticho. Un poireau très long et solide qui augmente son taux de critiques.
@@ -3109,6 +3127,14 @@ item,tanga-berry,ja,タンガのみ,ポケモンに持たせると効果バツ�
 item,tanga-berry,ko,리체열매,포켓몬에게 지니게 하면 효과가 굉장한 벌레 기술로 공격받았을 때 위력이 약해진다.
 item,tanga-berry,zh-Hans,扁樱果,让宝可梦携带后，在受到效果绝佳的虫属性招式攻击时，能令其威力减弱。
 item,tanga-berry,zh-Hant,扁櫻果,讓寶可夢攜帶後，在受到效果絕佳的蟲屬性招式攻擊時，能使其威力減弱。
+item,tatsugirinite,de,Nigiraginit,"Einer der mysteriösen Mega-Steine. Wird er von einem Nigiragi getragen, kann es im Kampf eine Mega-Entwicklung durchführen."
+item,tatsugirinite,es,Tatsugirita,Una de las misteriosas Megapiedras. Permite megaevolucionar a Tatsugiri en combate.
+item,tatsugirinite,fr,Nigirigonite,"Une variété de Méga-Gemme. Tenue par un Nigirigon, elle lui permet de méga-évoluer durant un combat."
+item,tatsugirinite,it,Tatsugirite,"Una delle misteriose Megapietre. Data a Tatsugiri, gli permette di megaevolversi durante la lotta."
+item,tatsugirinite,ja,シャリタツナイト,シャリタツに持たせておくと戦いのときメガシンカができる不思議なメガストーンの一種。
+item,tatsugirinite,ko,싸리용나이트,싸리용에게 지니게 하면 배틀할 때 메가진화할 수 있는 신비한 메가스톤의 일종.
+item,tatsugirinite,zh-Hans,米立龙进化石,让米立龙携带后，在战斗时就能进行超级进化的一种神奇超级石。
+item,tatsugirinite,zh-Hant,米立龍進化石,讓米立龍攜帶後，在戰鬥時就能進行超級進化的一種神奇超級石。
 item,terrain-extender,de,Feldbeschichtung,"Ein Item zum Tragen. Hat der Träger durch eine Attacke oder eine Fähigkeit ein Feld erzeugt, verlängert sich dessen Dauer."
 item,terrain-extender,es,Cubresuelos,"Al llevarlo, prolonga la duración de los campos creados por el Pokémon en el terreno de combate mediante movimientos o su habilidad."
 item,terrain-extender,fr,Champ’Duit,Objet à tenir. Il prolonge la durée des champs que le Pokémon peut créer sur le terrain avec une capacité ou un talent.
