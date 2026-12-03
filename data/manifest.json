@@ -174,12 +174,12 @@
   },
   {
    "table": "legacy_dex.csv",
-   "rows": 1838,
+   "rows": 1737,
    "files": [
     {
      "path": "legacy_dex.csv",
-     "rows": 1838,
-     "bytes": 514605
+     "rows": 1737,
+     "bytes": 481465
     }
    ]
   },
@@ -250,23 +250,23 @@
   },
   {
    "table": "ranked_detail.csv",
-   "rows": 64943,
+   "rows": 64986,
    "files": [
     {
      "path": "ranked_detail.csv",
-     "rows": 64943,
-     "bytes": 3485886
+     "rows": 64986,
+     "bytes": 3488194
     }
    ]
   },
   {
    "table": "ranked_spreads.csv",
-   "rows": 45173,
+   "rows": 45203,
    "files": [
     {
      "path": "ranked_spreads.csv",
-     "rows": 45173,
-     "bytes": 2488779
+     "rows": 45203,
+     "bytes": 2490366
     }
    ]
   },
@@ -277,7 +277,7 @@
     {
      "path": "upcoming_events.csv",
      "rows": 83,
-     "bytes": 5835
+     "bytes": 5850
     }
    ]
   },

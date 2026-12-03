@@ -31,14 +31,14 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [team_members/](team_members/) (2 parts) | 179,259 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
 | [matches.csv](data/matches.csv) | 66,485 | Round-by-round results: who played whom and who won |
 | [mechanics_changes.csv](data/mechanics_changes.csv) | 2 | Balance changes per regulation (a move's accuracy, power or effect chance changing) |
-| [legacy_dex.csv](data/legacy_dex.csv) | 1,838 | Pokémon, moves, abilities and items from other games, not available yet (reference only) |
+| [legacy_dex.csv](data/legacy_dex.csv) | 1,737 | Pokémon, moves, abilities and items from other games, not available yet (reference only) |
 | [legacy_events.csv](data/legacy_events.csv) | 137 | Official events from earlier games (training data for the mechanics models) |
 | [legacy_teams/](legacy_teams/) (3 parts) | 59,193 | Team sheets from those events (no player names) |
 | [legacy_matches.csv](data/legacy_matches.csv) | 240,109 | Round-by-round results from those events |
 | [ranked_snapshots.csv](data/ranked_snapshots.csv) | 6 | In-game ranked ladder snapshots: format, season, date |
 | [ranked_pokemon.csv](data/ranked_pokemon.csv) | 1,566 | Each snapshot's Pokémon ranking |
-| [ranked_detail.csv](data/ranked_detail.csv) | 64,943 | Each ranked Pokémon's most used moves, items, abilities, natures (with shares) and teammates |
-| [ranked_spreads.csv](data/ranked_spreads.csv) | 45,173 | Each ranked Pokémon's most used stat point spreads, with shares |
+| [ranked_detail.csv](data/ranked_detail.csv) | 64,986 | Each ranked Pokémon's most used moves, items, abilities, natures (with shares) and teammates |
+| [ranked_spreads.csv](data/ranked_spreads.csv) | 45,203 | Each ranked Pokémon's most used stat point spreads, with shares |
 | [upcoming_events.csv](data/upcoming_events.csv) | 83 | Upcoming official events: name, dates, place |
 | [localized_names.csv](data/localized_names.csv) | 10,677 | Pokémon, moves, abilities, items, natures and types in Spanish, French, German, Italian, Japanese, Korean and Chinese (official names, with the game's short text where there is one) |
 
