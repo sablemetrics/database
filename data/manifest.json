@@ -42,7 +42,7 @@
     {
      "path": "moves.csv",
      "rows": 520,
-     "bytes": 110231
+     "bytes": 110271
     }
    ]
   },
@@ -114,29 +114,29 @@
   },
   {
    "table": "tournaments.csv",
-   "rows": 677,
+   "rows": 681,
    "files": [
     {
      "path": "tournaments.csv",
-     "rows": 677,
-     "bytes": 70875
+     "rows": 681,
+     "bytes": 71463
     }
    ]
   },
   {
    "table": "teams.csv",
-   "rows": 30353,
+   "rows": 30946,
    "files": [
     {
      "path": "teams.csv",
-     "rows": 30353,
-     "bytes": 2399911
+     "rows": 30946,
+     "bytes": 2439677
     }
    ]
   },
   {
    "table": "team_members.csv",
-   "rows": 179259,
+   "rows": 182817,
    "files": [
     {
      "path": "team_members/part-001.csv",
@@ -145,8 +145,8 @@
     },
     {
      "path": "team_members/part-002.csv",
-     "rows": 2710,
-     "bytes": 319898
+     "rows": 6268,
+     "bytes": 739812
     }
    ]
   },
@@ -174,12 +174,12 @@
   },
   {
    "table": "source_usage.csv",
-   "rows": 30839,
+   "rows": 32457,
    "files": [
     {
      "path": "source_usage.csv",
-     "rows": 30839,
-     "bytes": 2221521
+     "rows": 32457,
+     "bytes": 2340915
     }
    ]
   },
@@ -196,12 +196,12 @@
   },
   {
    "table": "game_changes.csv",
-   "rows": 50,
+   "rows": 51,
    "files": [
     {
      "path": "game_changes.csv",
-     "rows": 50,
-     "bytes": 2022
+     "rows": 51,
+     "bytes": 3332
     }
    ]
   },
@@ -261,56 +261,56 @@
   },
   {
    "table": "ranked_snapshots.csv",
-   "rows": 6,
+   "rows": 7,
    "files": [
     {
      "path": "ranked_snapshots.csv",
-     "rows": 6,
-     "bytes": 421
+     "rows": 7,
+     "bytes": 481
     }
    ]
   },
   {
    "table": "ranked_pokemon.csv",
-   "rows": 1566,
+   "rows": 1809,
    "files": [
     {
      "path": "ranked_pokemon.csv",
-     "rows": 1566,
-     "bytes": 54822
+     "rows": 1809,
+     "bytes": 63235
     }
    ]
   },
   {
    "table": "ranked_detail.csv",
-   "rows": 64986,
+   "rows": 72047,
    "files": [
     {
      "path": "ranked_detail.csv",
-     "rows": 64986,
-     "bytes": 3488194
+     "rows": 72047,
+     "bytes": 3861554
     }
    ]
   },
   {
    "table": "ranked_spreads.csv",
-   "rows": 45203,
+   "rows": 48771,
    "files": [
     {
      "path": "ranked_spreads.csv",
-     "rows": 45203,
-     "bytes": 2490366
+     "rows": 48771,
+     "bytes": 2687161
     }
    ]
   },
   {
    "table": "upcoming_events.csv",
-   "rows": 83,
+   "rows": 71,
    "files": [
     {
      "path": "upcoming_events.csv",
-     "rows": 83,
-     "bytes": 5854
+     "rows": 71,
+     "bytes": 5040
     }
    ]
   },
