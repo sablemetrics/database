@@ -42,7 +42,7 @@
     {
      "path": "moves.csv",
      "rows": 520,
-     "bytes": 110271
+     "bytes": 110283
     }
    ]
   },
@@ -114,50 +114,50 @@
   },
   {
    "table": "tournaments.csv",
-   "rows": 681,
+   "rows": 1519,
    "files": [
     {
      "path": "tournaments.csv",
-     "rows": 681,
-     "bytes": 71463
+     "rows": 1519,
+     "bytes": 156783
     }
    ]
   },
   {
    "table": "teams.csv",
-   "rows": 30946,
+   "rows": 54132,
    "files": [
     {
      "path": "teams.csv",
-     "rows": 30946,
-     "bytes": 2439677
+     "rows": 54132,
+     "bytes": 3998421
     }
    ]
   },
   {
    "table": "team_members.csv",
-   "rows": 182817,
+   "rows": 319206,
    "files": [
     {
      "path": "team_members/part-001.csv",
-     "rows": 176549,
-     "bytes": 20971399
+     "rows": 180812,
+     "bytes": 20971509
     },
     {
      "path": "team_members/part-002.csv",
-     "rows": 6268,
-     "bytes": 739812
+     "rows": 138394,
+     "bytes": 16515136
     }
    ]
   },
   {
    "table": "matches.csv",
-   "rows": 66485,
+   "rows": 119170,
    "files": [
     {
      "path": "matches.csv",
-     "rows": 66485,
-     "bytes": 4307040
+     "rows": 119170,
+     "bytes": 7657958
     }
    ]
   },
@@ -174,12 +174,12 @@
   },
   {
    "table": "source_usage.csv",
-   "rows": 32457,
+   "rows": 33466,
    "files": [
     {
      "path": "source_usage.csv",
-     "rows": 32457,
-     "bytes": 2340915
+     "rows": 33466,
+     "bytes": 2423632
     }
    ]
   },
@@ -305,12 +305,12 @@
   },
   {
    "table": "upcoming_events.csv",
-   "rows": 71,
+   "rows": 66,
    "files": [
     {
      "path": "upcoming_events.csv",
-     "rows": 71,
-     "bytes": 5040
+     "rows": 66,
+     "bytes": 4737
     }
    ]
   },

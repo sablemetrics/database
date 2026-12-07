@@ -3,7 +3,7 @@
 The shared database behind the Sablemetrics apps: Pokémon Champions game data and tournament results, as plain CSV
 files (names instead of ids, so they open in any spreadsheet). The apps read it so you don't have to collect it yourself.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 ## Using it
 
@@ -26,12 +26,12 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [formats.csv](data/formats.csv) | 5 | Formats and regulations, with their official dates |
 | [format_pokemon.csv](data/format_pokemon.csv) | 1,313 | The Pokémon legal in each regulation |
 | [format_items.csv](data/format_items.csv) | 609 | The items legal in each regulation |
-| [tournaments.csv](data/tournaments.csv) | 681 | Tournaments: date, region, size, top cut |
-| [teams.csv](data/teams.csv) | 30,946 | Each player's result at a tournament: placement, record, opponents' win rates |
-| [team_members/](team_members/) (2 parts) | 182,817 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
-| [matches.csv](data/matches.csv) | 66,485 | Round-by-round results: who played whom and who won |
+| [tournaments.csv](data/tournaments.csv) | 1,519 | Tournaments: date, region, size, top cut |
+| [teams.csv](data/teams.csv) | 54,132 | Each player's result at a tournament: placement, record, opponents' win rates |
+| [team_members/](team_members/) (2 parts) | 319,206 | The six Pokémon of each team with item, ability, nature, moves and stat points where known |
+| [matches.csv](data/matches.csv) | 119,170 | Round-by-round results: who played whom and who won |
 | [mechanics_changes.csv](data/mechanics_changes.csv) | 6 | Balance changes per regulation (a move's accuracy, power or effect chance changing) |
-| [source_usage.csv](data/source_usage.csv) | 32,457 | Each format as Pokémon Showdown sees it: usage from its replays and Smogon's monthly ladder statistics, and Smogon's sample sets |
+| [source_usage.csv](data/source_usage.csv) | 33,466 | Each format as Pokémon Showdown sees it: usage from its replays and Smogon's monthly ladder statistics, and Smogon's sample sets |
 | [source_meta.csv](data/source_meta.csv) | 7 | What source_usage.csv stands on per format: games or battles counted, and when |
 | [game_changes.csv](data/game_changes.csv) | 51 | Other changes per regulation: moves Pokémon can newly learn, ability texts, Pokémon stats, types or abilities |
 | [legacy_dex.csv](data/legacy_dex.csv) | 1,735 | Pokémon, moves, abilities and items from other games, not available yet (reference only) |
@@ -42,7 +42,7 @@ Its data then matches this repository exactly (your own teams, settings and logs
 | [ranked_pokemon.csv](data/ranked_pokemon.csv) | 1,809 | Each snapshot's Pokémon ranking |
 | [ranked_detail.csv](data/ranked_detail.csv) | 72,047 | Each ranked Pokémon's most used moves, items, abilities, natures (with shares) and teammates |
 | [ranked_spreads.csv](data/ranked_spreads.csv) | 48,771 | Each ranked Pokémon's most used stat point spreads, with shares |
-| [upcoming_events.csv](data/upcoming_events.csv) | 71 | Upcoming official events: name, dates, place |
+| [upcoming_events.csv](data/upcoming_events.csv) | 66 | Upcoming official events: name, dates, place |
 | [localized_names.csv](data/localized_names.csv) | 10,717 | Pokémon, moves, abilities, items, natures and types in Spanish, French, German, Italian, Japanese, Korean and Chinese (official names, with the game's short text where there is one) |
 
 Every file is UTF-8 CSV with a header row and LF line endings. A large table is split into parts of at most 20 MB
