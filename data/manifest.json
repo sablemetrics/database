@@ -125,28 +125,28 @@
   },
   {
    "table": "teams.csv",
-   "rows": 54132,
+   "rows": 54297,
    "files": [
     {
      "path": "teams.csv",
-     "rows": 54132,
-     "bytes": 3998421
+     "rows": 54297,
+     "bytes": 4008542
     }
    ]
   },
   {
    "table": "team_members.csv",
-   "rows": 319206,
+   "rows": 320196,
    "files": [
     {
      "path": "team_members/part-001.csv",
-     "rows": 180812,
-     "bytes": 20971509
+     "rows": 180765,
+     "bytes": 20971495
     },
     {
      "path": "team_members/part-002.csv",
-     "rows": 138394,
-     "bytes": 16515136
+     "rows": 139431,
+     "bytes": 16663161
     }
    ]
   },
